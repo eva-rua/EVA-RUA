@@ -1,0 +1,1654 @@
+{
+  "id": "rt_rand_stack_blocks_three",
+  "domain": "robotwin",
+  "variant": "randomized",
+  "task": "stack_blocks_three",
+  "instruction": "Move the blocks into a centered stack ordered red block, green block, blue block from bottom up.",
+  "subtasks": null,
+  "subtask_instructions": null,
+  "video": "assets/videos/rt_rand_stack_blocks_three.mp4",
+  "poster": "assets/videos/rt_rand_stack_blocks_three_poster.png",
+  "resolution": [
+    1276,
+    316
+  ],
+  "fps": 20.0,
+  "duration_sec": 57.7,
+  "total_turns": 51,
+  "avg_output_tokens": 255.9,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 30,
+      "plan": "Head view: red block at (301, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the far right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block appears beside a gripper tip at the bottom of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right arm lifts and turns its wrist to align the open jaws with the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": 1.6,
+          "z": 7.1,
+          "roll": -0.05,
+          "pitch": 0.24,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 2,
+      "frame_start": 30,
+      "frame_end": 56,
+      "plan": "Head view: red block at (302, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the far right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block appears beside a gripper tip in the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right arm lifts and turns its wrist to align the open jaws with the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": 3.6,
+          "z": 4.4,
+          "roll": -0.04,
+          "pitch": 0.21,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 253,
+      "success": false
+    },
+    {
+      "turn": 3,
+      "frame_start": 56,
+      "frame_end": 88,
+      "plan": "Head view: red block at (301, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the far right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block appears just beyond the right gripper tip, while the left wrist faces a red-capped bottle. The left arm stays idle as the right arm lifts and turns its wrist to align the open jaws with the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.4,
+          "y": 6.3,
+          "z": 2.4,
+          "roll": -0.05,
+          "pitch": 0.26,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 251,
+      "success": false
+    },
+    {
+      "turn": 4,
+      "frame_start": 88,
+      "frame_end": 121,
+      "plan": "Head view: red block at (301, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the far right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block appears just beyond the gripper tip in the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right arm approaches the red block and turns its wrist to align the jaws with the block’s sides.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.5,
+          "y": 7.3,
+          "z": -0.6,
+          "roll": -0.05,
+          "pitch": 0.27,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 5,
+      "frame_start": 121,
+      "frame_end": 156,
+      "plan": "Head view: red block at (301, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the far right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block appears above the gripper tip in the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right arm lowers toward the red block and turns its wrist to align the jaws with the block’s sides.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.8,
+          "y": 8.3,
+          "z": -3.9,
+          "roll": -0.07,
+          "pitch": 0.31,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 6,
+      "frame_start": 156,
+      "frame_end": 190,
+      "plan": "Head view: red block at (301, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the far right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block appears above the fingertips in the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right arm lowers toward the red block and turns its wrist to align the jaws with the block’s sides.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -1.0,
+          "y": 7.2,
+          "z": -5.9,
+          "roll": -0.09,
+          "pitch": 0.24,
+          "yaw": -0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 256,
+      "success": false
+    },
+    {
+      "turn": 7,
+      "frame_start": 190,
+      "frame_end": 209,
+      "plan": "Head view: red block at (303, 103), green block at (235, 122), blue block at (47, 120), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The red block sits near the right edge of the table, with the green block closer to the center and the blue block across the table on the left. The red block fills much of the right wrist view beside a gripper tip, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper descends and aligns its jaws with the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.4,
+          "y": 1.2,
+          "z": -2.2,
+          "roll": -0.04,
+          "pitch": 0.04,
+          "yaw": -0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 252,
+      "success": false
+    },
+    {
+      "turn": 8,
+      "frame_start": 209,
+      "frame_end": 231,
+      "plan": "Head view: red block at (303, 102), green block at (235, 122), blue block at (47, 120), right TCP at (316, 78), left TCP off-frame. Both grippers are open and empty. The red block sits beneath the right gripper near the table’s right edge, with the green block closer to the center and the blue block across the table. The red block fills much of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper lowers toward the red block for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 0.3,
+          "z": -5.3,
+          "roll": 0.0,
+          "pitch": -0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 9,
+      "frame_start": 231,
+      "frame_end": 244,
+      "plan": "Head view: red block at (301, 101), green block at (235, 122), blue block at (47, 120), right TCP at (306, 94), left TCP off-frame. Both grippers are open and empty. The red block sits beneath the right gripper near the table edge, with the green block closer to the center and the blue block across the table. The red block fills the lower corner of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper lowers toward the red block for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": -0.1,
+          "z": -2.4,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 10,
+      "frame_start": 244,
+      "frame_end": 249,
+      "plan": "Head view: red block at (301, 102), green block at (235, 122), blue block at (47, 120), right TCP at (302, 98), left TCP off-frame. Both grippers are open and empty. The red block sits beneath the right gripper near the table edge, with the green block nearer the center and the blue block across the table. The red block fills the lower corner of the right wrist view, while the left wrist faces a bottle and a pale book. The left arm stays idle as the right gripper closes around the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 246,
+      "success": false
+    },
+    {
+      "turn": 11,
+      "frame_start": 249,
+      "frame_end": 272,
+      "plan": "Head view: red block at (300, 103), green block at (235, 122), blue block at (47, 120), right TCP at (301, 99), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the red block, which fills the lower corner of its wrist view. The blue block sits near the left edge of the table, the green block lies closer to the center, and the red block is at the far right. The left arm stays idle as the right arm lifts the red block clear of the tabletop for the base of the stack.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.9,
+          "y": 0.0,
+          "z": 6.6,
+          "roll": 0.13,
+          "pitch": 0.01,
+          "yaw": 0.13
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 12,
+      "frame_start": 272,
+      "frame_end": 299,
+      "plan": "Head view: red block at (310, 85), green block at (235, 122), blue block at (47, 120), right TCP at (312, 80), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the red block, which fills the lower corner of its wrist view. The blue block sits near the left edge of the table and the green block near the center-right; the red block is at the far right, with the intended stack position near the middle of the tabletop. The left arm stays idle as the right arm carries the red block toward the center and turns its wrist to align the block for placement.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -8.5,
+          "y": -1.9,
+          "z": -0.3,
+          "roll": -0.21,
+          "pitch": 0.01,
+          "yaw": -0.26
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 269,
+      "success": false
+    },
+    {
+      "turn": 13,
+      "frame_start": 299,
+      "frame_end": 321,
+      "plan": "Head view: red block at (268, 93), green block at (235, 122), blue block at (47, 120), right TCP at (270, 89), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the red block. The blue block sits apart from the green block on the opposite side of the table, and the right wrist view shows the held red block close beside the green block. The left arm stays idle as the right arm carries the red block toward the center of the tabletop for the base of the stack.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -4.8,
+          "y": -1.9,
+          "z": -0.3,
+          "roll": 0.05,
+          "pitch": -0.01,
+          "yaw": -0.05
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 14,
+      "frame_start": 321,
+      "frame_end": 353,
+      "plan": "Head view: red block at (248, 102), green block at (235, 123), blue block at (47, 120), right TCP at (249, 99), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the red block. The red block is above the green block near the center of the table, with the blue block apart on the left. The right wrist view shows the red block close to the camera and the green block just beyond it. The left arm stays idle as the right arm carries the red block toward the center of the stack and turns its wrist to align the block for placement.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -7.2,
+          "y": -4.9,
+          "z": -0.8,
+          "roll": 0.21,
+          "pitch": -0.02,
+          "yaw": 0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 266,
+      "success": false
+    },
+    {
+      "turn": 15,
+      "frame_start": 353,
+      "frame_end": 381,
+      "plan": "Head view: red block at (215, 128), green block at (225, 121), blue block at (47, 120), right TCP at (216, 124), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed and holding the red block. In the head view, the red block is beneath the right gripper near the green block, with the blue block farther across the tabletop; the left wrist view shows the blue block near the lower edge, and the right wrist view is close to the red block. The left arm stays idle as the right arm carries the red block toward the centered stacking target.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -7.3,
+          "y": -7.7,
+          "z": 0.3,
+          "roll": 0.06,
+          "pitch": 0.06,
+          "yaw": -0.06
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 266,
+      "success": false
+    },
+    {
+      "turn": 16,
+      "frame_start": 381,
+      "frame_end": 400,
+      "plan": "Head view: red block at (179, 161), green block at (231, 121), blue block at (46, 120), right TCP at (180, 157), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the red block, which fills much of the right wrist view. The green block sits behind and to the right of the red block, and the blue block sits farther left on the tabletop. The left arm stays idle as the right arm lowers the red block toward the center of the table and turns its wrist to align the block with the stack base.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.6,
+          "y": -0.2,
+          "z": -2.5,
+          "roll": -0.22,
+          "pitch": -0.01,
+          "yaw": -0.22
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 259,
+      "success": false
+    },
+    {
+      "turn": 17,
+      "frame_start": 400,
+      "frame_end": 405,
+      "plan": "Head view: red block at (176, 167), green block at (230, 121), blue block at (46, 120), right TCP at (177, 163), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the red block at the intended base position near the center of the table. The green block sits behind and to the right of the red block, and the blue block sits farther left. The red block fills the lower corner of the right wrist view, while the left wrist faces a bottle and a pale notebook. The left arm stays idle as the right gripper opens to release the red block onto the tabletop.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 268,
+      "success": false
+    },
+    {
+      "turn": 18,
+      "frame_start": 405,
+      "frame_end": 428,
+      "plan": "Head view: red block at (177, 173), green block at (231, 121), blue block at (47, 120), right TCP at (178, 164), left TCP off-frame. Both grippers are open and empty. The right gripper hovers over the red block at the base of the stack, with the green target behind it on the right and the blue block farther across the table on the left. The red block fills much of the right wrist view, while the left wrist faces a bottle away from the blocks. The left arm stays idle as the right gripper lifts clear of the red block in preparation for the green grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": -0.2,
+          "z": 6.4,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 264,
+      "success": false
+    },
+    {
+      "turn": 19,
+      "frame_start": 428,
+      "frame_end": 452,
+      "plan": "Head view: red block at (177, 172), green block at (231, 119), blue block at (46, 120), right TCP at (180, 147), left TCP off-frame. Both grippers are open and empty. The right gripper hovers above the red block, with the green target behind it on the right and the blue block farther across the table on the left. The red block fills much of the right wrist view, while the left wrist faces a bottle and a pale book. The left arm stays idle as the right gripper approaches the green block for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 2.0,
+          "y": 3.5,
+          "z": 0.0,
+          "roll": -0.08,
+          "pitch": 0.01,
+          "yaw": 0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 253,
+      "success": false
+    },
+    {
+      "turn": 20,
+      "frame_start": 452,
+      "frame_end": 481,
+      "plan": "Head view: red block at (176, 172), green block at (231, 124), blue block at (47, 120), right TCP at (190, 132), left TCP off-frame. Both grippers are open and empty. The red block sits near the front center of the table, with the green block behind it on the right and the blue block farther left. The red block fills much of the right wrist view beneath the gripper, while the left wrist faces a bottle and a pale book. The left arm stays idle as the right gripper approaches the red block for the base of the stack.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 6.0,
+          "y": 6.1,
+          "z": -0.7,
+          "roll": -0.09,
+          "pitch": 0.03,
+          "yaw": 0.09
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 256,
+      "success": false
+    },
+    {
+      "turn": 21,
+      "frame_start": 481,
+      "frame_end": 512,
+      "plan": "Head view: red block at (176, 172), green block at (232, 121), blue block at (47, 120), right TCP at (224, 109), left TCP off-frame. Both grippers are open and empty. The right gripper hovers above the green block, which sits behind and to the right of the red base block, with the blue block farther left. The green block appears at the upper right of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper approaches the green block for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 2.9,
+          "y": 3.1,
+          "z": -0.1,
+          "roll": -0.16,
+          "pitch": 0.02,
+          "yaw": 0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 254,
+      "success": false
+    },
+    {
+      "turn": 22,
+      "frame_start": 512,
+      "frame_end": 534,
+      "plan": "Head view: red block at (176, 172), green block at (232, 121), blue block at (47, 120), right TCP at (236, 96), left TCP off-frame. Both grippers are open and empty. The green block sits beneath the right gripper, behind the red base block, with the blue block across the table on the left. The green block fills much of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper lowers toward the green block for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 0.3,
+          "z": -5.3,
+          "roll": 0.0,
+          "pitch": -0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 23,
+      "frame_start": 534,
+      "frame_end": 548,
+      "plan": "Head view: red block at (176, 173), green block at (232, 120), blue block at (47, 120), right TCP at (233, 110), left TCP off-frame. Both grippers are open and empty. The right gripper hovers above the green block, which sits behind and to the right of the red base block, with the blue block farther left. The green block fills the lower corner of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper lowers toward the green block for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.2,
+          "y": 0.0,
+          "z": -2.5,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 252,
+      "success": false
+    },
+    {
+      "turn": 24,
+      "frame_start": 548,
+      "frame_end": 553,
+      "plan": "Head view: red block at (176, 172), green block at (232, 121), blue block at (47, 120), right TCP at (231, 118), left TCP off-frame. Both grippers are open and empty. The right jaws straddle the green block, which sits behind and to the right of the red base block, with the blue block farther left. The green block fills the lower corner of the right wrist view, while the left wrist faces a red-capped bottle. The left arm stays idle as the right gripper closes around the green block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 246,
+      "success": false
+    },
+    {
+      "turn": 25,
+      "frame_start": 553,
+      "frame_end": 576,
+      "plan": "Head view: red block at (176, 172), green block at (229, 123), blue block at (47, 120), right TCP at (229, 118), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the green block, which fills the lower corner of the right wrist view. From above, the red block sits nearer the front of the table than the held green block, and the blue block sits farther left. The left arm stays idle as the right arm lifts the green block clear of the tabletop for placement atop the red base.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.0,
+          "z": 6.6,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 253,
+      "success": false
+    },
+    {
+      "turn": 26,
+      "frame_start": 576,
+      "frame_end": 604,
+      "plan": "Head view: red block at (176, 172), green block at (234, 104), blue block at (47, 120), right TCP at (235, 99), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the green block, which fills much of the right wrist view. The red block sits near the front center as the stack base, with the blue block farther left and the held green block behind it on the right. The left arm stays idle as the right arm carries the green block toward the center of the tabletop and turns its wrist to align the block over the red base.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -4.8,
+          "y": -3.4,
+          "z": 0.8,
+          "roll": 0.29,
+          "pitch": -0.01,
+          "yaw": 0.13
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 263,
+      "success": false
+    },
+    {
+      "turn": 27,
+      "frame_start": 604,
+      "frame_end": 622,
+      "plan": "Head view: red block at (176, 172), green block at (214, 117), blue block at (47, 120), right TCP at (215, 112), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the green block. The red block sits nearer the front of the table than the held green block, and the blue block sits farther left. The right wrist view shows the green block close to the camera with the red block below and to its left. The left arm stays idle as the right arm carries the green block toward the center of the table and turns its wrist to align the block over the red base.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -1.9,
+          "y": -1.5,
+          "z": 0.2,
+          "roll": 0.21,
+          "pitch": -0.01,
+          "yaw": 0.13
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 271,
+      "success": false
+    },
+    {
+      "turn": 28,
+      "frame_start": 622,
+      "frame_end": 655,
+      "plan": "Head view: red block at (176, 172), green block at (205, 124), blue block at (47, 120), right TCP at (206, 119), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the green block. The red block sits nearer the front of the table than the held green block, with the blue block farther left. The right wrist view shows the green block close beside the red block, while the left wrist view faces a bottle away from the stack. The left arm stays idle as the right arm lifts the green block and aligns it over the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -5.3,
+          "y": -6.4,
+          "z": 1.6,
+          "roll": 0.14,
+          "pitch": 0.04,
+          "yaw": -0.14
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 265,
+      "success": false
+    },
+    {
+      "turn": 29,
+      "frame_start": 655,
+      "frame_end": 669,
+      "plan": "Head view: red block at (177, 175), green block at (178, 146), blue block at (47, 120), right TCP at (179, 143), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the green block. The green block is aligned above the red base, with the blue block still separate on the left side of the table. The right wrist view shows the green block close to the camera and the red base just beyond it. The left arm stays idle as the right arm lowers the green block toward the top of the red base.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.4,
+          "y": 0.2,
+          "z": -2.1,
+          "roll": -0.01,
+          "pitch": -0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 30,
+      "frame_start": 669,
+      "frame_end": 682,
+      "plan": "Head view: red block at (176, 176), green block at (175, 150), blue block at (47, 120), right TCP at (176, 147), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the green block. The green block is aligned over the red base near the center of the table, with the blue block apart on the left. The right wrist view shows the green block close to the camera and the red base just beyond it. The left arm stays idle as the right arm lowers the green block toward the red base.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": -0.1,
+          "z": -2.3,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 255,
+      "success": false
+    },
+    {
+      "turn": 31,
+      "frame_start": 682,
+      "frame_end": 687,
+      "plan": "Head view: red block at (178, 176), green block at (175, 157), blue block at (47, 120), right TCP at (176, 153), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed and holding the green block. In the head view, the green block is positioned over the red block near the center, with the blue block separate nearby; the right-wrist view shows the green block above the red block, and the left-wrist view shows the idle arm beside the tabletop objects. The left arm stays idle as the right gripper opens to release the green block onto the red block.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 266,
+      "success": false
+    },
+    {
+      "turn": 32,
+      "frame_start": 687,
+      "frame_end": 714,
+      "plan": "Head view: red block at (177, 176), green block at (175, 158), blue block at (47, 120), right TCP at (176, 153), left TCP off-frame. The left gripper is open and empty, while the right gripper is open after releasing the green block. In the head view, the green block is stacked on the red block near the center, and the blue block remains separate; the right gripper is above the stack, while the left gripper is out of view. The right arm settles smoothly away from the released block without re-grasping, and the left arm stays idle.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.1,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": -0.2,
+          "z": 6.6,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 261,
+      "success": false
+    },
+    {
+      "turn": 33,
+      "frame_start": 714,
+      "frame_end": 737,
+      "plan": "Head view: red block at (176, 176), green block at (175, 157), blue block at (47, 120), right TCP at (179, 134), left TCP off-frame. The left gripper is open and empty, and the right gripper is open above the green block it released onto the red base. The blue block sits apart on the left and peeks into the lower corner of the left wrist view, while the green block fills much of the right wrist view with the red base visible behind it. The left arm lifts in preparation for grasping the blue block as the right arm settles smoothly above the stack.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.2,
+          "z": 2.5,
+          "roll": 0.02,
+          "pitch": 0.09,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 2.9,
+          "y": 0.1,
+          "z": 2.6,
+          "roll": -0.29,
+          "pitch": -0.11,
+          "yaw": -0.27
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 264,
+      "success": false
+    },
+    {
+      "turn": 34,
+      "frame_start": 737,
+      "frame_end": 764,
+      "plan": "Head view: red block at (176, 176), green block at (175, 158), blue block at (47, 120), right TCP at (186, 124), left TCP off-frame. The left gripper is open and empty, and the right gripper is open after releasing the green block. The blue block sits apart from the stack on the left and appears at the lower edge of the left wrist view, while the green block rests on the red base beneath the right gripper and fills the right wrist view. The left arm lifts and turns its wrist to align the jaws with the blue block as the right arm settles smoothly above the stack.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": 2.0,
+          "z": 4.7,
+          "roll": 0.04,
+          "pitch": 0.21,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 7.2,
+          "y": -1.1,
+          "z": 4.8,
+          "roll": 0.01,
+          "pitch": -0.24,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 267,
+      "success": false
+    },
+    {
+      "turn": 35,
+      "frame_start": 764,
+      "frame_end": 793,
+      "plan": "Head view: red block at (177, 176), green block at (174, 159), blue block at (47, 120), right TCP at (229, 95), left TCP off-frame. The left gripper is open and empty, and the right gripper is open after releasing the green block. The blue block sits apart from the centered stack, where green rests on red; it appears near the bottom of the left wrist view, while the stack is visible in the right wrist view. The left arm lifts and turns its wrist to align the jaws with the blue block as the right arm settles smoothly without re-grasping.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": 3.8,
+          "z": 2.9,
+          "roll": 0.04,
+          "pitch": 0.23,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 6.5,
+          "y": -2.7,
+          "z": 2.4,
+          "roll": -0.04,
+          "pitch": -0.2,
+          "yaw": -0.05
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 261,
+      "success": false
+    },
+    {
+      "turn": 36,
+      "frame_start": 793,
+      "frame_end": 820,
+      "plan": "Head view: red block at (176, 176), green block at (175, 159), blue block at (47, 120), right TCP at (275, 84), left TCP off-frame. The left gripper is open and empty, and the right gripper is open after releasing the green block. The blue block sits apart from the centered stack, where green rests on red; it appears near the lower edge of the left wrist view, while the stack appears beside a fingertip in the right wrist view. The left arm approaches the blue block and turns its wrist to align the jaws with the block’s sides as the right arm settles smoothly without re-grasping.",
+      "action": {
+        "left_arm": {
+          "x": 0.3,
+          "y": 5.5,
+          "z": 0.9,
+          "roll": 0.04,
+          "pitch": 0.27,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 6.2,
+          "y": -4.1,
+          "z": -0.1,
+          "roll": -0.07,
+          "pitch": -0.2,
+          "yaw": -0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 269,
+      "success": false
+    },
+    {
+      "turn": 37,
+      "frame_start": 820,
+      "frame_end": 849,
+      "plan": "Head view: red block at (176, 176), green block at (176, 157), blue block at (48, 120), left TCP off-frame, right TCP off-frame. The left gripper is open and empty, and the right gripper is open after releasing the green block. The blue block sits apart from the centered stack, where green rests on red; it appears beyond the left fingertip in the wrist view, while the stack is partly visible at the lower edge of the right wrist view. The left arm approaches the blue block and turns its wrist to align the jaws with the block’s sides as the right arm settles smoothly.",
+      "action": {
+        "left_arm": {
+          "x": 0.5,
+          "y": 5.7,
+          "z": -0.9,
+          "roll": 0.04,
+          "pitch": 0.25,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 4.6,
+          "y": -4.4,
+          "z": -2.4,
+          "roll": -0.08,
+          "pitch": -0.2,
+          "yaw": -0.09
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 259,
+      "success": false
+    },
+    {
+      "turn": 38,
+      "frame_start": 849,
+      "frame_end": 877,
+      "plan": "Head view: red block at (176, 174), green block at (176, 158), blue block at (47, 120), left TCP off-frame, right TCP off-frame. The left gripper is open and empty, and the right gripper is open after releasing the green block. The blue block sits apart from the centered stack, where green rests on red; it appears above the left gripper tip in the wrist view, while a corner of the stack appears in the right wrist view. The left arm lowers toward the blue block and turns its wrist to align the jaws with the block’s sides, while the right arm settles smoothly without re-grasping.",
+      "action": {
+        "left_arm": {
+          "x": 0.9,
+          "y": 6.4,
+          "z": -2.5,
+          "roll": 0.05,
+          "pitch": 0.26,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 3.3,
+          "y": -3.8,
+          "z": -5.0,
+          "roll": -0.1,
+          "pitch": -0.24,
+          "yaw": -0.1
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 263,
+      "success": false
+    },
+    {
+      "turn": 39,
+      "frame_start": 877,
+      "frame_end": 909,
+      "plan": "Head view: red block at (176, 176), green block at (174, 158), blue block at (47, 120), left TCP at (12, 89), right TCP off-frame. The left gripper is open and empty, while the right gripper is open after releasing its object. In the head view, the blue block sits apart from the centered stack, where the green block rests on the red block; the left-wrist view shows the blue block prominently, and the right-wrist view shows the tabletop after release. The left arm lowers toward the blue block while aligning and reorienting its wrist, as the right arm settles smoothly without re-grasping.",
+      "action": {
+        "left_arm": {
+          "x": 1.3,
+          "y": 7.0,
+          "z": -5.1,
+          "roll": 0.11,
+          "pitch": 0.25,
+          "yaw": 0.03
+        },
+        "right_arm": {
+          "x": 2.1,
+          "y": -1.9,
+          "z": -6.8,
+          "roll": -0.13,
+          "pitch": -0.36,
+          "yaw": -0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 272,
+      "success": false
+    },
+    {
+      "turn": 40,
+      "frame_start": 909,
+      "frame_end": 931,
+      "plan": "Head view: red block at (176, 174), green block at (176, 158), blue block at (47, 118), left TCP at (32, 91), right TCP off-frame. The left gripper is open and empty above the blue block, which fills much of the left wrist view. The blue block sits behind and left of the centered stack, where the green block rests on the red base. The right gripper is open after release, with the stack outside its wrist view. The left arm lowers toward the blue block as the right arm settles smoothly without re-grasping.",
+      "action": {
+        "left_arm": {
+          "x": 0.3,
+          "y": 0.6,
+          "z": -6.8,
+          "roll": -0.08,
+          "pitch": 0.0,
+          "yaw": -0.09
+        },
+        "right_arm": {
+          "x": 0.2,
+          "y": -0.1,
+          "z": -0.4,
+          "roll": -0.01,
+          "pitch": -0.05,
+          "yaw": -0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 253,
+      "success": false
+    },
+    {
+      "turn": 41,
+      "frame_start": 931,
+      "frame_end": 942,
+      "plan": "Head view: red block at (176, 176), green block at (175, 159), blue block at (47, 118), left TCP at (41, 111), right TCP off-frame. The left gripper is open and empty above the blue block, which fills the lower corner of its wrist view. The green block rests on the red block near the center of the table, with the blue block farther back on the left. The right gripper is open after release, and its wrist camera faces a teal bottle. The left arm lowers toward the blue block as the right arm settles smoothly.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": 0.0,
+          "z": -1.6,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 42,
+      "frame_start": 942,
+      "frame_end": 947,
+      "plan": "Head view: red block at (176, 176), green block at (176, 159), blue block at (48, 120), left TCP at (43, 116), right TCP off-frame. The left gripper is open and empty beside the blue block, which fills the lower corner of the left wrist view. The green block rests on the red block near the center of the table, with the blue block farther back on the left. The right gripper is open after release, and its wrist camera faces a teal bottle. The left gripper closes around the blue block as the right arm settles smoothly.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": -8.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 251,
+      "success": false
+    },
+    {
+      "turn": 43,
+      "frame_start": 947,
+      "frame_end": 970,
+      "plan": "Head view: red block at (176, 176), green block at (176, 159), blue block at (47, 119), left TCP at (45, 116), right TCP off-frame. The left gripper is closed around the blue block, which fills the lower corner of the left wrist view. From above, the blue block is offset from the centered stack, where the green block rests on the red base. The left arm lifts the blue block while aligning it over the green block, and the open right gripper settles smoothly after release.",
+      "action": {
+        "left_arm": {
+          "x": -0.4,
+          "y": 0.1,
+          "z": 6.6,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 243,
+      "success": false
+    },
+    {
+      "turn": 44,
+      "frame_start": 970,
+      "frame_end": 989,
+      "plan": "Head view: red block at (176, 174), green block at (176, 158), blue block at (37, 101), left TCP at (35, 97), right TCP off-frame. The left gripper is closed around the blue block, which fills the lower corner of the left wrist view. The blue block sits above and left of the centered stack, where the green block rests on the red base. The right gripper is open after release, with a fingertip visible below the teal bottle in its wrist view. The left arm carries the blue block toward the top of the stack as the right arm settles smoothly.",
+      "action": {
+        "left_arm": {
+          "x": 2.1,
+          "y": 0.1,
+          "z": 0.6,
+          "roll": -0.02,
+          "pitch": 0.0,
+          "yaw": 0.02
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 256,
+      "success": false
+    },
+    {
+      "turn": 45,
+      "frame_start": 989,
+      "frame_end": 1020,
+      "plan": "Head view: red block at (176, 174), green block at (175, 157), blue block at (45, 99), left TCP at (44, 95), right TCP off-frame. The left gripper is closed around the blue block, which fills the lower corner of its wrist view. The blue block sits above and left of the centered stack, where the green block rests on the red base. The right gripper is open after release, with a fingertip visible below the teal bottle in its wrist view. The left arm carries the blue block toward the top of the stack as the right arm settles smoothly.",
+      "action": {
+        "left_arm": {
+          "x": 8.6,
+          "y": -1.1,
+          "z": 1.1,
+          "roll": -0.07,
+          "pitch": -0.02,
+          "yaw": 0.07
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 255,
+      "success": false
+    },
+    {
+      "turn": 46,
+      "frame_start": 1020,
+      "frame_end": 1049,
+      "plan": "Head view: red block at (176, 176), green block at (176, 159), blue block at (86, 102), left TCP at (85, 97), right TCP off-frame. The left gripper is closed around the blue block, which fills the lower corner of its wrist view. From above, the blue block sits above and left of the centered stack, where the green block rests on the red base. The left arm lifts the blue block while aligning it over the green block, and the open right gripper settles smoothly after release.",
+      "action": {
+        "left_arm": {
+          "x": 8.4,
+          "y": -3.5,
+          "z": 2.0,
+          "roll": -0.07,
+          "pitch": -0.01,
+          "yaw": 0.07
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 243,
+      "success": false
+    },
+    {
+      "turn": 47,
+      "frame_start": 1049,
+      "frame_end": 1075,
+      "plan": "Head view: red block at (176, 176), green block at (176, 159), blue block at (127, 111), left TCP at (127, 107), right TCP off-frame. The left gripper is closed around the blue block, which fills the lower corner of its wrist view. From above, the blue block sits above and left of the centered stack, where the green block rests on the red base. The left arm lifts the blue block while aligning it over the green top face, and the open right gripper settles smoothly after release.",
+      "action": {
+        "left_arm": {
+          "x": 7.1,
+          "y": -5.7,
+          "z": 3.0,
+          "roll": -0.04,
+          "pitch": 0.05,
+          "yaw": 0.04
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 247,
+      "success": false
+    },
+    {
+      "turn": 48,
+      "frame_start": 1075,
+      "frame_end": 1086,
+      "plan": "Head view: red block at (176, 176), green block at (174, 158), blue block at (166, 126), left TCP at (167, 122), right TCP off-frame. The left gripper is closed around the blue block, which sits above the green block in the centered stack with the red base below. The blue block fills the foreground of the left wrist view, with green and red visible beyond it. The left arm carries the blue block toward the center of the green top face as the open right gripper settles smoothly after release.",
+      "action": {
+        "left_arm": {
+          "x": 1.1,
+          "y": -1.0,
+          "z": 0.6,
+          "roll": 0.01,
+          "pitch": -0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 49,
+      "frame_start": 1086,
+      "frame_end": 1104,
+      "plan": "Head view: red block at (176, 176), green block at (174, 158), blue block at (172, 128), left TCP at (173, 125), right TCP off-frame. The left gripper is closed around the blue block directly above the green block, which rests on the red base at the center of the table. The blue block fills the foreground of the left wrist view, with green and red visible beyond it. The left arm lowers the blue block toward the top of the green block as the open right gripper settles smoothly after release.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": -2.2,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 50,
+      "frame_start": 1104,
+      "frame_end": 1122,
+      "plan": "Head view: red block at (177, 176), green block at (174, 159), blue block at (173, 137), left TCP at (173, 133), right TCP off-frame. The left gripper is closed around the blue block, aligned above the green block on the red base at the center of the table. The blue block fills the foreground of the left wrist view, with green and red visible beyond it. The left arm lowers the blue block toward the top of the green block as the open right gripper settles smoothly after release.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": -2.2,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 243,
+      "success": false
+    },
+    {
+      "turn": 51,
+      "frame_start": 1122,
+      "frame_end": 1124,
+      "plan": "Head view: red block at (177, 176), green block at (174, 159), blue block at (171, 142), left TCP at (172, 140), right TCP off-frame. The left gripper is closed around the blue block, centered above the green block on the red base. The blue block fills the foreground of the left wrist view, with green and red visible beyond it. The left gripper opens to release the blue block onto the green block as the right arm settles smoothly with its gripper open after release.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 8.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 239,
+      "success": true
+    }
+  ]
+}

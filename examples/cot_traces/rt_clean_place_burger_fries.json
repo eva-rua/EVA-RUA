@@ -1,0 +1,886 @@
+{
+  "id": "rt_clean_place_burger_fries",
+  "domain": "robotwin",
+  "variant": "clean",
+  "task": "place_burger_fries",
+  "instruction": "With two arms, pick the smooth hamburg and the Potato fries packaged in red carton for the rectangular plastic tray.",
+  "subtasks": null,
+  "subtask_instructions": null,
+  "video": "assets/videos/rt_clean_place_burger_fries.mp4",
+  "poster": "assets/videos/rt_clean_place_burger_fries_poster.png",
+  "resolution": [
+    1276,
+    316
+  ],
+  "fps": 20.0,
+  "duration_sec": 30.6,
+  "total_turns": 27,
+  "avg_output_tokens": 249.4,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 29,
+      "plan": "Head view: burger at (33, 157), tray at (177, 180), left TCP off-frame, right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper sits beside the dark brown rectangular tray, with the red carton of golden fries partly visible at the opposite edge of the head view. Each wrist view shows a black gripper tip against the white tabletop. Both arms lift as the wrists turn to align the left gripper with the burger and the right gripper with the fries carton.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 1.0,
+          "z": 4.3,
+          "roll": -0.01,
+          "pitch": 0.23,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 1.1,
+          "z": 3.7,
+          "roll": 0.01,
+          "pitch": 0.25,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 242,
+      "success": false
+    },
+    {
+      "turn": 2,
+      "frame_start": 29,
+      "frame_end": 62,
+      "plan": "Head view: burger at (35, 158), tray at (177, 180), left TCP off-frame, right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper sits beside the dark brown rectangular tray, with the red carton of fries partly visible at the opposite edge of the head view. The wrist views show dark gripper tips against the white tabletop, but the food items are not yet visible there. Both arms lift and turn their wrists to align the left gripper with the burger and the right gripper with the fries carton.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 3.6,
+          "z": 2.7,
+          "roll": -0.01,
+          "pitch": 0.34,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 3.4,
+          "z": 2.2,
+          "roll": 0.01,
+          "pitch": 0.35,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 249,
+      "success": false
+    },
+    {
+      "turn": 3,
+      "frame_start": 62,
+      "frame_end": 93,
+      "plan": "Head view: burger at (35, 156), tray at (177, 180), left TCP off-frame, right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper sits beside the left edge of the dark brown rectangular tray, while the red carton of golden fries is partly visible beyond the opposite edge. The left wrist view shows the burger beside a black gripper tip, and the right wrist view shows the carton beside the other tip. The left arm approaches the burger and the right arm approaches the carton, each turning its wrist to align the open jaws for a grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": 6.2,
+          "z": 0.1,
+          "roll": -0.01,
+          "pitch": 0.42,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 5.5,
+          "z": 0.1,
+          "roll": 0.01,
+          "pitch": 0.41,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 4,
+      "frame_start": 93,
+      "frame_end": 126,
+      "plan": "Head view: burger at (35, 158), tray at (177, 180), left TCP off-frame, right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper sits beside the brown rectangular tray in the head view, while the red carton of golden fries is visible in the right-wrist view; the wrist views show each target near its corresponding gripper. The left arm lowers toward the burger and reorients its wrist, while the right arm lowers toward the fries and reorients its wrist.",
+      "action": {
+        "left_arm": {
+          "x": 0.4,
+          "y": 8.0,
+          "z": -2.4,
+          "roll": -0.02,
+          "pitch": 0.43,
+          "yaw": -0.02
+        },
+        "right_arm": {
+          "x": -0.6,
+          "y": 7.2,
+          "z": -1.9,
+          "roll": 0.01,
+          "pitch": 0.42,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 244,
+      "success": false
+    },
+    {
+      "turn": 5,
+      "frame_start": 126,
+      "frame_end": 147,
+      "plan": "Head view: burger at (33, 155), tray at (177, 180), left TCP at (1, 128), right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper sits beside the dark brown rectangular tray in the head view, while the red carton of golden fries is visible in the right-wrist view; the left-wrist view shows the burger close by. The left arm lowers toward the burger as the right arm lowers toward the fries carton, preparing to grasp both items.",
+      "action": {
+        "left_arm": {
+          "x": 0.4,
+          "y": 3.3,
+          "z": -1.2,
+          "roll": -0.02,
+          "pitch": 0.14,
+          "yaw": -0.02
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 2.9,
+          "z": -1.2,
+          "roll": -0.06,
+          "pitch": 0.14,
+          "yaw": -0.06
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 244,
+      "success": false
+    },
+    {
+      "turn": 6,
+      "frame_start": 147,
+      "frame_end": 169,
+      "plan": "Head view: burger at (33, 156), tray at (177, 178), left TCP at (7, 124), right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper with orange markings is visible near the left side of the head view and prominently in the left-wrist view; the red carton of yellow fries is visible in the right-wrist view, while the rectangular brown tray sits centrally in the head view. The left arm lowers toward the burger as the right arm lowers toward the fries carton.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": 0.9,
+          "z": -5.6,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": -0.02
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.8,
+          "z": -5.5,
+          "roll": 0.02,
+          "pitch": 0.0,
+          "yaw": 0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 247,
+      "success": false
+    },
+    {
+      "turn": 7,
+      "frame_start": 169,
+      "frame_end": 181,
+      "plan": "Head view: burger at (35, 158), tray at (177, 180), left TCP at (20, 139), right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger in its pale wrapper sits beside the left gripper, across the brown rectangular tray from the red carton visible at the far edge of the head view. The left wrist view shows the burger beside a black fingertip, while the right wrist view shows yellow fries protruding from the carton beside the other fingertip. Both arms lower their open grippers toward their respective targets.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": 0.2,
+          "z": -1.4,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.2,
+          "z": -1.4,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 251,
+      "success": false
+    },
+    {
+      "turn": 8,
+      "frame_start": 181,
+      "frame_end": 195,
+      "plan": "Head view: burger at (33, 158), tray at (177, 180), left TCP at (21, 142), right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger sits beneath the left gripper beside the brown rectangular tray, with its pale golden crust visible in the left wrist view. The right wrist view shows yellow fries protruding from the red carton beside the tray. The left arm lowers toward the burger while the right arm lowers toward the carton.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.4,
+          "z": -1.4,
+          "roll": 0.03,
+          "pitch": -0.02,
+          "yaw": 0.03
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": -0.4,
+          "z": -1.2,
+          "roll": 0.0,
+          "pitch": -0.02,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 235,
+      "success": false
+    },
+    {
+      "turn": 9,
+      "frame_start": 195,
+      "frame_end": 200,
+      "plan": "Head view: burger at (33, 158), tray at (177, 180), left TCP at (23, 146), right TCP off-frame. fries outside head frame, check wrist view. Both grippers are open and empty. The smooth burger sits beneath the left gripper beside the brown rectangular tray, with its golden-brown edge visible in the left wrist view. The right wrist view shows yellow fries protruding from the red carton beside the right gripper. The left gripper closes around the burger as the right gripper closes around the carton.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": -8.0
+        },
+        "right_gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 235,
+      "success": false
+    },
+    {
+      "turn": 10,
+      "frame_start": 200,
+      "frame_end": 217,
+      "plan": "Head view: burger at (29, 157), tray at (177, 180), left TCP at (24, 146), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger beside the brown rectangular tray, and the right gripper is closed around the red carton of yellow fries outside the tray’s opposite edge. The left wrist view shows the burger’s tan bun beside a black gripper finger, while the right wrist view shows the fries protruding from the carton. Both arms lift their grasped items above the tabletop.",
+      "action": {
+        "left_arm": {
+          "x": -0.1,
+          "y": 0.7,
+          "z": 2.5,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.02
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 0.8,
+          "z": 2.5,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 11,
+      "frame_start": 217,
+      "frame_end": 243,
+      "plan": "Head view: burger at (26, 150), tray at (177, 179), left TCP at (21, 137), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger beside the brown rectangular tray, and the right gripper is closed around the red carton of fries beyond the opposite rim. The left wrist view shows the burger’s pale golden crust beside a black gripper finger, while the right wrist view shows yellow fries protruding from the carton. Both arms lift their grasped items above the tabletop.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": -0.3,
+          "z": 7.4,
+          "roll": 0.01,
+          "pitch": -0.01,
+          "yaw": 0.02
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": -0.4,
+          "z": 7.3,
+          "roll": -0.01,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 12,
+      "frame_start": 243,
+      "frame_end": 267,
+      "plan": "Head view: burger at (12, 129), tray at (177, 180), left TCP at (6, 115), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger, whose pale tan crust fills the lower corner of the left wrist view. The brown rectangular tray sits near the center of the head view, while the right gripper is closed around the red carton of yellow fries visible in the right wrist view. The left arm carries the burger toward the tray while the right arm holds the fries steady.",
+      "action": {
+        "left_arm": {
+          "x": 8.7,
+          "y": 0.8,
+          "z": 0.3,
+          "roll": 0.04,
+          "pitch": 0.01,
+          "yaw": 0.05
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.2,
+          "z": 0.2,
+          "roll": 0.0,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 243,
+      "success": false
+    },
+    {
+      "turn": 13,
+      "frame_start": 267,
+      "frame_end": 291,
+      "plan": "Head view: burger at (61, 126), tray at (177, 180), left TCP at (57, 111), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger, whose pale wrapper and golden-brown edge fill the lower corner of the left wrist view. The brown rectangular tray sits below and to the right of the burger in the head view. The right gripper is closed around the red carton, with yellow fries visible in the right wrist view. The left arm carries the burger toward the tray while the right arm holds the carton steady.",
+      "action": {
+        "left_arm": {
+          "x": 8.5,
+          "y": -2.0,
+          "z": 0.2,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 253,
+      "success": false
+    },
+    {
+      "turn": 14,
+      "frame_start": 291,
+      "frame_end": 309,
+      "plan": "Head view: burger at (107, 137), tray at (177, 180), left TCP at (105, 121), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth, pale-gold burger just above the upper left rim of the brown rectangular tray. The right gripper is closed around the red carton of yellow fries, visible in the right wrist view but outside the head view. The left arm carries the burger toward the tray’s open interior while the right arm holds the fries steady.",
+      "action": {
+        "left_arm": {
+          "x": 4.5,
+          "y": -1.7,
+          "z": 0.5,
+          "roll": -0.14,
+          "pitch": -0.01,
+          "yaw": -0.14
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": -0.02,
+          "pitch": 0.0,
+          "yaw": -0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 242,
+      "success": false
+    },
+    {
+      "turn": 15,
+      "frame_start": 309,
+      "frame_end": 332,
+      "plan": "Head view: burger at (131, 143), tray at (177, 180), left TCP at (130, 128), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger just above the upper left corner of the brown rectangular tray, with the burger’s pale wrapper visible against the textured tray interior in the wrist view. The right gripper is closed around the red carton of yellow fries outside the head view. The left arm lowers the burger toward the tray surface while the right arm holds the carton steady.",
+      "action": {
+        "left_arm": {
+          "x": 0.5,
+          "y": 0.3,
+          "z": -6.1,
+          "roll": -0.05,
+          "pitch": -0.01,
+          "yaw": -0.05
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": -0.04,
+          "pitch": 0.0,
+          "yaw": -0.03
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 16,
+      "frame_start": 332,
+      "frame_end": 345,
+      "plan": "Head view: burger at (136, 159), tray at (177, 178), left TCP at (135, 146), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger above the left side of the brown rectangular tray, with the raised rim visible beside the burger in the left wrist view. The right gripper is closed around the red carton of golden fries, visible in the right wrist view but outside the head view. The left arm lowers the burger toward the tray surface while the right arm holds the fries steady.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": -0.1,
+          "z": -2.1,
+          "roll": 0.16,
+          "pitch": 0.01,
+          "yaw": 0.16
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 248,
+      "success": false
+    },
+    {
+      "turn": 17,
+      "frame_start": 345,
+      "frame_end": 350,
+      "plan": "Head view: burger at (136, 165), tray at (177, 178), left TCP at (135, 153), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is closed around the smooth burger, holding it just above the brown rectangular tray. The left wrist view shows the burger’s pale wrapper beside the tray rim, while the right wrist view shows the right gripper closed around the red carton of yellow fries outside the tray. The left gripper opens to release the burger onto the tray while the right arm stays still with the fries.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 8.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 243,
+      "success": false
+    },
+    {
+      "turn": 18,
+      "frame_start": 350,
+      "frame_end": 375,
+      "plan": "Head view: burger at (136, 168), tray at (177, 180), left TCP at (135, 153), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is open above the released burger, whose pale bun rests on the brown rectangular tray. The right gripper is closed around the red carton, with yellow fries visible in the right wrist view. The left arm settles smoothly above the burger without re-grasping it, while the right arm stays still with the carton secured.",
+      "action": {
+        "left_arm": {
+          "x": -0.5,
+          "y": 0.3,
+          "z": 7.6,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.03
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": -0.02,
+          "pitch": 0.0,
+          "yaw": -0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 236,
+      "success": false
+    },
+    {
+      "turn": 19,
+      "frame_start": 375,
+      "frame_end": 401,
+      "plan": "Head view: burger at (136, 168), tray at (177, 180), left TCP at (129, 129), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is open above the released burger, whose white and orange wrapper rests on the brown tray beside the rim visible in the left wrist view. The right gripper is closed around the red carton, with yellow fries protruding above the rim in the right wrist view. The left arm settles smoothly without re-grasping the burger as the right arm carries the carton toward the open space beside it.",
+      "action": {
+        "left_arm": {
+          "x": -4.8,
+          "y": -1.0,
+          "z": 2.3,
+          "roll": -0.42,
+          "pitch": -0.16,
+          "yaw": -0.33
+        },
+        "right_arm": {
+          "x": -3.1,
+          "y": 0.9,
+          "z": 0.1,
+          "roll": -0.05,
+          "pitch": 0.01,
+          "yaw": -0.05
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 252,
+      "success": false
+    },
+    {
+      "turn": 20,
+      "frame_start": 401,
+      "frame_end": 433,
+      "plan": "Head view: burger at (137, 167), tray at (177, 178), left TCP at (102, 116), right TCP off-frame. fries outside head frame, check wrist view. The left gripper is open above the brown rectangular tray after releasing the burger, whose pale wrapper with orange markings rests inside the rim in the left wrist view. The right gripper is closed around the red carton, with yellow fries visible beside the rim in the right wrist view. The left arm settles smoothly without re-grasping the burger as the right arm carries the carton toward the open space beside it.",
+      "action": {
+        "left_arm": {
+          "x": -6.7,
+          "y": -4.0,
+          "z": 2.1,
+          "roll": -0.15,
+          "pitch": -0.24,
+          "yaw": -0.05
+        },
+        "right_arm": {
+          "x": -4.8,
+          "y": 0.6,
+          "z": -0.1,
+          "roll": -0.05,
+          "pitch": 0.01,
+          "yaw": -0.05
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 252,
+      "success": false
+    },
+    {
+      "turn": 21,
+      "frame_start": 433,
+      "frame_end": 459,
+      "plan": "Head view: fries at (304, 140), burger at (137, 168), tray at (177, 180), left TCP at (59, 111), right TCP at (305, 117). The left gripper is open after releasing the burger, which rests on the brown rectangular tray; the right gripper is closed and holding the red carton of yellow fries. In the head view, the tray and burger are near the center, while the fries are beside it; the wrist views show the burger on the tray and the fries close to the right gripper. The left arm settles smoothly without re-grasping as the right arm carries the fries toward the tray.",
+      "action": {
+        "left_arm": {
+          "x": -4.6,
+          "y": -4.6,
+          "z": -0.4,
+          "roll": 0.04,
+          "pitch": -0.21,
+          "yaw": 0.07
+        },
+        "right_arm": {
+          "x": -4.0,
+          "y": -0.4,
+          "z": -0.2,
+          "roll": -0.12,
+          "pitch": 0.01,
+          "yaw": -0.11
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 275,
+      "success": false
+    },
+    {
+      "turn": 22,
+      "frame_start": 459,
+      "frame_end": 489,
+      "plan": "Head view: fries at (282, 143), burger at (137, 167), tray at (177, 184), left TCP at (25, 121), right TCP at (283, 120). The left gripper is open after releasing the burger, which rests on the left side of the brown rectangular tray and is partly visible at the edge of the left wrist view. The right gripper is closed around the red carton of yellow fries just outside the tray’s right rim, with the fries filling much of the right wrist view. The left arm settles smoothly without re-grasping the burger as the right arm carries the fries toward the open space beside it.",
+      "action": {
+        "left_arm": {
+          "x": -3.9,
+          "y": -5.8,
+          "z": -3.6,
+          "roll": 0.13,
+          "pitch": -0.31,
+          "yaw": 0.11
+        },
+        "right_arm": {
+          "x": -5.8,
+          "y": -1.7,
+          "z": -0.3,
+          "roll": -0.18,
+          "pitch": 0.01,
+          "yaw": -0.16
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 273,
+      "success": false
+    },
+    {
+      "turn": 23,
+      "frame_start": 489,
+      "frame_end": 520,
+      "plan": "Head view: fries at (250, 155), burger at (136, 168), tray at (177, 178), right TCP at (250, 132), left TCP off-frame. The left gripper is open after releasing the burger, which rests on the brown tray; the right gripper is closed and holding the red carton of yellow fries. In the head view, the fries are beside the tray while the burger is on it, and the right-wrist view shows the fries close to the tray surface. The left arm settles smoothly without re-grasping, as the right arm carries the fries toward the tray.",
+      "action": {
+        "left_arm": {
+          "x": -2.1,
+          "y": -3.4,
+          "z": -5.0,
+          "roll": 0.23,
+          "pitch": -0.41,
+          "yaw": 0.1
+        },
+        "right_arm": {
+          "x": -5.7,
+          "y": -2.4,
+          "z": 0.1,
+          "roll": 0.0,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 259,
+      "success": false
+    },
+    {
+      "turn": 24,
+      "frame_start": 520,
+      "frame_end": 545,
+      "plan": "Head view: fries at (217, 167), burger at (136, 167), tray at (177, 179), right TCP at (217, 143), left TCP off-frame. The left gripper is open after releasing the burger, which rests on the brown tray; the right gripper is closed and holding the red carton of yellow fries above the tray. The head view shows the burger and fries positioned over the rectangular tray, while the wrist views show the fries close-up and the left arm away from the placement area. The left arm settles smoothly without re-grasping as the right arm carries the fries toward the tray.",
+      "action": {
+        "left_arm": {
+          "x": -0.6,
+          "y": -0.6,
+          "z": -1.1,
+          "roll": 0.13,
+          "pitch": -0.21,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": -0.8,
+          "y": -0.3,
+          "z": 0.2,
+          "roll": 0.17,
+          "pitch": -0.01,
+          "yaw": 0.18
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 263,
+      "success": false
+    },
+    {
+      "turn": 25,
+      "frame_start": 545,
+      "frame_end": 568,
+      "plan": "Head view: fries at (213, 167), burger at (136, 168), tray at (177, 180), right TCP at (213, 143), left TCP off-frame. The left gripper is open after releasing the burger, which rests on the brown tray; the right gripper is closed and holding the red carton of yellow fries above the tray. The head view shows the burger and fries positioned over the rectangular tray, while the right-wrist view shows the fries close to the tray surface. The left arm settles smoothly without re-grasping, as the right arm lowers the fries toward the tray.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.4,
+          "y": 0.3,
+          "z": -5.9,
+          "roll": 0.11,
+          "pitch": -0.01,
+          "yaw": 0.11
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 26,
+      "frame_start": 568,
+      "frame_end": 580,
+      "plan": "Head view: fries at (211, 182), burger at (136, 167), tray at (177, 178), right TCP at (211, 161), left TCP off-frame. The left gripper is open after releasing the burger, which rests on the brown tray beside the red carton; the right gripper is closed and holding the fries. In the head view, the burger and fries are positioned within the rectangular tray, while the right-wrist view shows the yellow fries in their red carton against the tray surface. The left arm settles smoothly without re-grasping, as the right arm lowers the fries toward the tray.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.2,
+          "y": 0.2,
+          "z": -1.7,
+          "roll": -0.12,
+          "pitch": 0.01,
+          "yaw": -0.12
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 260,
+      "success": false
+    },
+    {
+      "turn": 27,
+      "frame_start": 580,
+      "frame_end": 582,
+      "plan": "Head view: fries at (210, 187), burger at (136, 168), tray at (177, 180), right TCP at (210, 166), left TCP off-frame. The left gripper is open after releasing the burger, which rests on the left side of the brown rectangular tray. The right gripper is closed around the red carton above the tray’s right side, with yellow fries prominent in the right wrist view. The left arm settles smoothly clear of the burger as the right gripper opens to release the carton onto the tray.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 240,
+      "success": true
+    }
+  ]
+}

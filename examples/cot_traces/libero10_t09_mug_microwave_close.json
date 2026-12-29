@@ -1,0 +1,589 @@
+{
+  "id": "libero10_t09_mug_microwave_close",
+  "domain": "libero",
+  "variant": "long",
+  "task": "libero_10/task_9/trial_9",
+  "instruction": "put the yellow and white mug in the microwave and close it",
+  "subtasks": null,
+  "subtask_instructions": null,
+  "video": "assets/videos/libero10_t09_mug_microwave_close.mp4",
+  "poster": "assets/videos/libero10_t09_mug_microwave_close_poster.png",
+  "resolution": [
+    1032,
+    512
+  ],
+  "fps": 20.0,
+  "duration_sec": 11.8,
+  "total_turns": 27,
+  "avg_output_tokens": 180.4,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 9,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (63, 31). The gripper is open and empty. In the agent view, the yellow and white mug sits below the gripper, with the open microwave to the mug’s right. In the wrist view, the mug’s rim is near the top center, its yellow handle points right, and the gripper fingers frame the lower edge. The gripper moves toward the mug to line up for a grasp.",
+      "action": {
+        "arm": {
+          "x": 5.9,
+          "y": 0.1,
+          "z": -0.9,
+          "roll": 0.01,
+          "pitch": -0.02,
+          "yaw": -0.12
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 184,
+      "success": false
+    },
+    {
+      "turn": 2,
+      "frame_start": 9,
+      "frame_end": 21,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (63, 36). The gripper is open and empty. In the agent view, the yellow and white mug sits below the gripper, with the gray mug farther left and the open microwave to the right. In the wrist view, the target mug appears near the upper center, its yellow handle pointing right, while the microwave rim crosses the lower left. The gripper moves toward the mug as the wrist turns to align the fingers for a grasp.",
+      "action": {
+        "arm": {
+          "x": 8.7,
+          "y": -2.7,
+          "z": -0.8,
+          "roll": 0.16,
+          "pitch": 0.14,
+          "yaw": -0.26
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 191,
+      "success": false
+    },
+    {
+      "turn": 3,
+      "frame_start": 21,
+      "frame_end": 30,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (58, 45). The gripper is open and empty above the yellow and white mug, which sits between the gray mug and the black microwave with its door open. In the wrist view, the mug’s rim is near the center, with its yellow handle pointing toward the upper right and the gripper fingers visible along the lower edge. The gripper lowers toward the mug as the wrist turns to align the fingers for a grasp.",
+      "action": {
+        "arm": {
+          "x": 3.8,
+          "y": -1.8,
+          "z": -2.4,
+          "roll": 0.14,
+          "pitch": 0.27,
+          "yaw": -0.34
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 187,
+      "success": false
+    },
+    {
+      "turn": 4,
+      "frame_start": 30,
+      "frame_end": 38,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (54, 51). The gripper is open and empty above the yellow and white mug, which sits between the gray mug and the black microwave with its door open. In the wrist view, the mug’s white rim is just beyond the fingertips, with its yellow handle pointing toward the upper right. The gripper descends toward the mug as the wrist turns to align the fingers for a grasp.",
+      "action": {
+        "arm": {
+          "x": 1.5,
+          "y": -1.7,
+          "z": -3.7,
+          "roll": -0.03,
+          "pitch": 0.21,
+          "yaw": -0.31
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 180,
+      "success": false
+    },
+    {
+      "turn": 5,
+      "frame_start": 38,
+      "frame_end": 44,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (52, 62). The gripper is open and empty, hovering above and slightly left of the yellow and white mug. The mug sits between the gray mug and the black microwave, whose door is open. In the wrist view, the mug’s white rim is visible just beyond the fingertips, with its yellow handle extending away from the gripper. The gripper lowers toward the mug while aligning its fingers for the grasp.",
+      "action": {
+        "arm": {
+          "x": 0.8,
+          "y": -0.2,
+          "z": -3.1,
+          "roll": -0.05,
+          "pitch": 0.08,
+          "yaw": -0.19
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 186,
+      "success": false
+    },
+    {
+      "turn": 6,
+      "frame_start": 44,
+      "frame_end": 49,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (51, 66). The gripper is open and empty, hovering above and slightly to the left of the yellow and white mug. The black microwave sits beyond the mug on the right, while the wrist view shows the mug’s white rim just ahead of the fingertips with its yellow handle visible beyond the rim. The gripper lowers toward the mug, aligning its fingers for the grasp.",
+      "action": {
+        "arm": {
+          "x": 0.6,
+          "y": 0.9,
+          "z": -3.3,
+          "roll": -0.07,
+          "pitch": 0.01,
+          "yaw": -0.07
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 178,
+      "success": false
+    },
+    {
+      "turn": 7,
+      "frame_start": 49,
+      "frame_end": 54,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (53, 70). The gripper is open and empty, hovering above and slightly to the left of the yellow and white mug. The black microwave sits beyond the mug on the right, while the wrist view shows the mug’s white rim near the lower center with its yellow handle rising behind it. The gripper lowers toward the mug, aligning its fingers for the grasp.",
+      "action": {
+        "arm": {
+          "x": -1.7,
+          "y": 0.2,
+          "z": -3.7,
+          "roll": -0.04,
+          "pitch": 0.01,
+          "yaw": -0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 176,
+      "success": false
+    },
+    {
+      "turn": 8,
+      "frame_start": 54,
+      "frame_end": 64,
+      "plan": "Agent view: yellow and white mug at (61, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (53, 73). The gripper is open and empty, poised beside the yellow-and-white mug. In the agent view, the mug sits near the center of the tabletop with the microwave to its right; the wrist view shows the mug’s yellow handle close beneath the gripper. The immediate intent is to close the gripper around the mug to grasp it.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 0.1,
+          "z": -0.3,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 171,
+      "success": false
+    },
+    {
+      "turn": 9,
+      "frame_start": 64,
+      "frame_end": 68,
+      "plan": "Agent view: yellow and white mug at (62, 85), microwave door handle at (68, 52), microwave interior off-frame, TCP at (54, 74). The gripper is partially closed around the yellow and white mug, which sits just below and to the right of the wrist in the agent view. The open black microwave is farther right, while the wrist view shows the mug’s yellow handle close to the gripper against the tabletop. The gripper lifts the mug clear of the surface for placement inside the microwave.",
+      "action": {
+        "arm": {
+          "x": 0.8,
+          "y": 1.0,
+          "z": 1.6,
+          "roll": -0.06,
+          "pitch": -0.01,
+          "yaw": -0.05
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 177,
+      "success": false
+    },
+    {
+      "turn": 10,
+      "frame_start": 68,
+      "frame_end": 75,
+      "plan": "Agent view: yellow and white mug at (63, 83), microwave door handle at (68, 52), microwave interior off-frame, TCP at (56, 73). The gripper is closed around the yellow and white mug, which sits just below and to the right of the wrist in the agent view. The open black microwave is farther right, while the wrist view shows the mug’s yellow handle close to the gripper against the tabletop. Lift the mug clear of the table and carry it toward the microwave opening while maintaining the grasp.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": 4.1,
+          "z": 2.9,
+          "roll": -0.03,
+          "pitch": 0.02,
+          "yaw": -0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 179,
+      "success": false
+    },
+    {
+      "turn": 11,
+      "frame_start": 75,
+      "frame_end": 83,
+      "plan": "Agent view: yellow and white mug at (70, 81), microwave door handle at (68, 51), microwave interior at (127, 73), TCP at (63, 71). The gripper is closed around the yellow and white mug, which sits just below and to the right of the wrist in the agent view. The open black microwave is farther right, while the wrist view shows the mug’s yellow side between the dark gripper fingers. Lift the mug clear of the tabletop and carry it horizontally toward the microwave opening.",
+      "action": {
+        "arm": {
+          "x": 0.2,
+          "y": 6.5,
+          "z": 2.6,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 181,
+      "success": false
+    },
+    {
+      "turn": 12,
+      "frame_start": 83,
+      "frame_end": 93,
+      "plan": "Agent view: yellow and white mug at (81, 76), microwave door handle unconfirmed, microwave interior off-frame, TCP at (75, 67). The gripper is closed around the yellow and white mug, which sits just below the wrist beside the open black microwave. The mug’s yellow handle is visible between the dark fingertips in the wrist view, while the agent view shows the mug close to the microwave opening. The gripper carries the mug toward the opening while keeping it upright.",
+      "action": {
+        "arm": {
+          "x": -0.3,
+          "y": 9.3,
+          "z": -0.6,
+          "roll": 0.07,
+          "pitch": 0.01,
+          "yaw": 0.03
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 166,
+      "success": false
+    },
+    {
+      "turn": 13,
+      "frame_start": 93,
+      "frame_end": 103,
+      "plan": "Agent view: yellow and white mug at (97, 77), microwave door handle unconfirmed, microwave interior at (127, 71), TCP at (92, 67). The gripper is closed around the yellow and white mug, which sits just below the wrist beside the open black microwave. In the wrist view, the mug’s yellow side fills the center between the dark gripper fingers, with the tabletop visible beyond it. The gripper carries the mug toward the microwave opening.",
+      "action": {
+        "arm": {
+          "x": -1.6,
+          "y": 8.8,
+          "z": 0.6,
+          "roll": 0.02,
+          "pitch": 0.01,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 168,
+      "success": false
+    },
+    {
+      "turn": 14,
+      "frame_start": 103,
+      "frame_end": 107,
+      "plan": "Agent view: yellow and white mug at (109, 77), microwave door handle at (68, 55), microwave interior off-frame, TCP at (106, 68). The gripper is closed around the yellow and white mug at the opening of the black microwave. In the tabletop view, the mug sits just below the gripper and slightly left of the microwave’s center; in the wrist view, its yellow body is centered between the dark edges of the opening. The gripper carries the mug farther into the cavity while maintaining its grasp.",
+      "action": {
+        "arm": {
+          "x": 0.0,
+          "y": 1.9,
+          "z": -0.5,
+          "roll": 0.02,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 181,
+      "success": false
+    },
+    {
+      "turn": 15,
+      "frame_start": 107,
+      "frame_end": 119,
+      "plan": "Agent view: yellow and white mug at (111, 69), microwave door handle at (68, 53), microwave interior off-frame, TCP at (109, 66). The gripper is closed around the yellow and white mug at the opening of the black microwave. In the tabletop view, the arm partly obscures the mug, and a gray mug sits apart on the wood surface. The wrist view shows the yellow mug centered between the gripper fingers over the microwave interior. The gripper opens to release the mug inside the microwave.",
+      "action": {
+        "arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -0.1,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 179,
+      "success": false
+    },
+    {
+      "turn": 16,
+      "frame_start": 119,
+      "frame_end": 124,
+      "plan": "Agent view: yellow and white mug at (109, 73), microwave door handle at (68, 53), microwave interior at (127, 72), TCP at (109, 67). The gripper is open after releasing the mug. In the tabletop view, the arm partly obscures the yellow and white mug at the black microwave opening, with the gripper just above it; a gray mug sits farther across the table. The wrist view shows the yellow handle close up against the dark opening. The arm settles smoothly near the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": 0.3,
+          "y": -1.2,
+          "z": 2.1,
+          "roll": -0.08,
+          "pitch": 0.02,
+          "yaw": -0.07
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 191,
+      "success": false
+    },
+    {
+      "turn": 17,
+      "frame_start": 124,
+      "frame_end": 131,
+      "plan": "Agent view: yellow and white mug at (111, 78), microwave door handle at (68, 54), microwave interior at (127, 72), TCP at (109, 64). The gripper is open after releasing the mug. In the tabletop view, the arm partly obscures the yellow and white mug beside the black microwave, with a gray mug farther across the table. The wrist view shows the released mug between the open fingers, its white rim visible and its yellow handle upright. The arm settles smoothly near the microwave door without re-grasping the mug.",
+      "action": {
+        "arm": {
+          "x": -0.2,
+          "y": -5.9,
+          "z": 4.9,
+          "roll": -0.07,
+          "pitch": 0.04,
+          "yaw": -0.05
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 191,
+      "success": false
+    },
+    {
+      "turn": 18,
+      "frame_start": 131,
+      "frame_end": 137,
+      "plan": "Agent view: yellow and white mug at (109, 80), microwave door handle at (68, 55), microwave interior off-frame, TCP at (100, 57). The gripper is open after releasing the mug. In the tabletop view, the gripper sits above and slightly left of the yellow and white mug at the black microwave opening; in the wrist view, the mug rests inside the dark cavity with its white rim visible and its yellow handle extending toward the gripper. The arm settles smoothly away from the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": -2.4,
+          "y": -1.5,
+          "z": 3.9,
+          "roll": 0.02,
+          "pitch": 0.01,
+          "yaw": 0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 185,
+      "success": false
+    },
+    {
+      "turn": 19,
+      "frame_start": 137,
+      "frame_end": 147,
+      "plan": "Agent view: yellow and white mug at (109, 76), microwave door handle at (67, 53), microwave interior off-frame, TCP at (96, 47). The gripper is open after releasing the yellow and white mug. In the tabletop view, the gripper is above and beside the black microwave, with the mug partly obscured near the door; the wrist view shows the mug’s white rim and yellow handle inside the dark cavity. The arm settles smoothly away from the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": -7.3,
+          "y": -0.2,
+          "z": 3.5,
+          "roll": 0.01,
+          "pitch": -0.13,
+          "yaw": 0.16
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 177,
+      "success": false
+    },
+    {
+      "turn": 20,
+      "frame_start": 147,
+      "frame_end": 157,
+      "plan": "Agent view: yellow and white mug at (108, 70), microwave door handle at (68, 53), microwave interior off-frame, TCP at (93, 35). The gripper is open after releasing the yellow and white mug. In the tabletop view, the gripper is above and to the left of the black microwave, with the mug partly obscured near the open door; in the wrist view, the mug rests on the microwave shelf beside the door edge. The arm settles smoothly away from the mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": -7.7,
+          "y": 0.0,
+          "z": -1.0,
+          "roll": 0.02,
+          "pitch": -0.05,
+          "yaw": 0.19
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 180,
+      "success": false
+    },
+    {
+      "turn": 21,
+      "frame_start": 157,
+      "frame_end": 167,
+      "plan": "Agent view: yellow and white mug at (108, 72), microwave door handle at (68, 53), microwave interior off-frame, TCP at (91, 30). The gripper is open after releasing the yellow and white mug. In the tabletop view, the mug sits below and slightly to the right of the gripper, just inside the black microwave beside its open door. The wrist view shows the mug partly cropped at the edge of the dark door frame. The arm settles smoothly clear of the mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": -7.7,
+          "y": 0.0,
+          "z": -2.8,
+          "roll": -0.01,
+          "pitch": -0.02,
+          "yaw": 0.23
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 180,
+      "success": false
+    },
+    {
+      "turn": 22,
+      "frame_start": 167,
+      "frame_end": 175,
+      "plan": "Agent view: yellow and white mug at (108, 70), microwave door handle at (68, 53), microwave interior off-frame, TCP at (90, 28). The gripper is open after releasing the yellow and white mug. In the tabletop view, the mug sits near the open black microwave, below and to the right of the gripper; the wrist view shows the tabletop and microwave edge rather than the mug. The arm settles smoothly away from the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": -5.0,
+          "y": -1.0,
+          "z": -4.5,
+          "roll": 0.03,
+          "pitch": -0.07,
+          "yaw": 0.16
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 173,
+      "success": false
+    },
+    {
+      "turn": 23,
+      "frame_start": 175,
+      "frame_end": 181,
+      "plan": "Agent view: yellow and white mug at (109, 70), microwave door handle at (68, 53), microwave interior off-frame, TCP at (87, 30). The gripper is open after releasing the mug. In the tabletop view, the gripper is above and to the left of the black microwave, whose door stands open; the wrist view shows the dark door frame along the edge of the pale tabletop. The yellow and white mug is not clearly identifiable in either view. The arm settles smoothly away from the release area without re-grasping the mug.",
+      "action": {
+        "arm": {
+          "x": -1.1,
+          "y": -1.2,
+          "z": -3.5,
+          "roll": 0.03,
+          "pitch": -0.06,
+          "yaw": 0.11
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 186,
+      "success": false
+    },
+    {
+      "turn": 24,
+      "frame_start": 181,
+      "frame_end": 186,
+      "plan": "Agent view: yellow and white mug at (108, 76), microwave door handle at (67, 53), microwave interior off-frame, TCP at (85, 34). The gripper is open after releasing the mug. In the tabletop view, the gripper is above and to the left of the black microwave, whose door stands open; the wrist view shows mostly bare tabletop with the arm along the lower edge. The yellow and white mug is not clearly identifiable in either view. The arm settles smoothly away from the mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": 1.8,
+          "y": -1.0,
+          "z": -1.8,
+          "roll": 0.04,
+          "pitch": -0.07,
+          "yaw": 0.07
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 183,
+      "success": false
+    },
+    {
+      "turn": 25,
+      "frame_start": 186,
+      "frame_end": 191,
+      "plan": "Agent view: yellow and white mug at (108, 76), microwave door handle at (68, 54), microwave interior off-frame, TCP at (84, 39). The gripper is open after releasing the mug. In the tabletop view, the gripper is above and to the left of the black microwave, whose door stands open; the wrist view shows mostly bare tabletop, with the mug’s yellow and white coloring unclear. The arm settles smoothly away from the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": 4.9,
+          "y": -0.4,
+          "z": -1.0,
+          "roll": 0.04,
+          "pitch": -0.11,
+          "yaw": 0.09
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 174,
+      "success": false
+    },
+    {
+      "turn": 26,
+      "frame_start": 191,
+      "frame_end": 201,
+      "plan": "Agent view: yellow and white mug at (108, 70), microwave door handle at (67, 53), microwave interior off-frame, TCP at (83, 42). The gripper is open and empty after releasing the mug. In the agent view, the microwave is on the right with its door open, while the mug appears as a pale object with a yellow area near the microwave; the wrist view shows the tabletop and microwave edge. The arm settles smoothly away from the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": 7.9,
+          "y": 1.0,
+          "z": -0.2,
+          "roll": 0.01,
+          "pitch": -0.11,
+          "yaw": 0.11
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 176,
+      "success": false
+    },
+    {
+      "turn": 27,
+      "frame_start": 201,
+      "frame_end": 205,
+      "plan": "Agent view: yellow and white mug at (108, 78), microwave door handle at (83, 73), microwave interior at (127, 72), TCP at (85, 49). The gripper is open and empty after releasing the mug. In the agent view, the microwave is on the right, with its dark door and yellow-and-white mug visible near the opening; the gripper is above the door area, while the wrist view shows the nearby tabletop and part of the microwave edge. The arm settles smoothly away from the released mug without re-grasping it.",
+      "action": {
+        "arm": {
+          "x": 5.9,
+          "y": 3.5,
+          "z": -0.4,
+          "roll": 0.03,
+          "pitch": -0.04,
+          "yaw": 0.15
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 191,
+      "success": true
+    }
+  ]
+}

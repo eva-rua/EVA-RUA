@@ -1,0 +1,982 @@
+{
+  "id": "rt_rand_put_object_cabinet",
+  "domain": "robotwin",
+  "variant": "randomized",
+  "task": "put_object_cabinet",
+  "instruction": "Open the cabinet with smooth finish's drawer and set the shiny red plastic stapler inside with the other arm.",
+  "subtasks": null,
+  "subtask_instructions": null,
+  "video": "assets/videos/rt_rand_put_object_cabinet.mp4",
+  "poster": "assets/videos/rt_rand_put_object_cabinet_poster.png",
+  "resolution": [
+    1276,
+    316
+  ],
+  "fps": 20.0,
+  "duration_sec": 33.3,
+  "total_turns": 30,
+  "avg_output_tokens": 235.6,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 30,
+      "plan": "Head view: stapler at (292, 206), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The shiny red stapler lies near the lower right edge of the head view, in front of the light wood cabinet and its closed drawer. The stapler is outside both wrist views, with the cabinet edge visible beside the bottles in the right wrist view. The left arm stays idle while the right arm lifts and turns its wrist to align the open gripper with the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -1.2,
+          "y": 1.6,
+          "z": 3.4,
+          "roll": 0.13,
+          "pitch": 0.39,
+          "yaw": 0.1
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 222,
+      "success": false
+    },
+    {
+      "turn": 2,
+      "frame_start": 30,
+      "frame_end": 64,
+      "plan": "Head view: stapler at (291, 206), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The shiny red stapler lies near the lower right edge of the head view, in front of the light wood cabinet and its closed drawer. The stapler is outside both wrist views; the left wrist faces the bottles and orange tray, while the right wrist faces the cabinet side and bottles. The left arm stays idle as the right arm lifts and turns its wrist to align the open gripper with the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -2.8,
+          "y": 4.7,
+          "z": 1.4,
+          "roll": 0.16,
+          "pitch": 0.59,
+          "yaw": 0.13
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 230,
+      "success": false
+    },
+    {
+      "turn": 3,
+      "frame_start": 64,
+      "frame_end": 97,
+      "plan": "Head view: stapler at (292, 209), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The shiny red stapler lies near the lower right edge of the tabletop, in front of the light wood cabinet with its closed drawer and silver handle. The stapler appears beside a dark gripper tip in the right wrist view, while the left wrist faces the bottles and orange tray. The left arm stays idle as the right arm approaches the stapler and turns its wrist to align the jaws for a grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -4.8,
+          "y": 5.9,
+          "z": -0.6,
+          "roll": 0.02,
+          "pitch": 0.55,
+          "yaw": -0.02
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 229,
+      "success": false
+    },
+    {
+      "turn": 4,
+      "frame_start": 97,
+      "frame_end": 107,
+      "plan": "Head view: stapler at (290, 207), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The shiny red stapler lies near the lower right edge of the tabletop, in front of the light wood cabinet with its closed drawer and silver handle. The stapler fills much of the right wrist view beside a black gripper tip, while the left wrist faces the bottles and orange tray. The left arm stays idle as the right gripper approaches the stapler for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.4,
+          "y": 0.5,
+          "z": -0.1,
+          "roll": -0.01,
+          "pitch": 0.03,
+          "yaw": -0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 223,
+      "success": false
+    },
+    {
+      "turn": 5,
+      "frame_start": 107,
+      "frame_end": 138,
+      "plan": "Head view: stapler at (290, 207), right TCP at (319, 172), left TCP off-frame. Both grippers are open and empty. The shiny red stapler lies on the patterned tabletop below and slightly left of the right gripper, with the closed wooden drawer behind it. The stapler fills much of the right wrist view, while the left wrist faces the bottles and orange tray. The left arm stays idle as the right gripper descends and aligns its jaws with the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.4,
+          "y": 0.7,
+          "z": -7.9,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 228,
+      "success": false
+    },
+    {
+      "turn": 6,
+      "frame_start": 138,
+      "frame_end": 152,
+      "plan": "Head view: stapler at (290, 207), right TCP at (301, 193), left TCP off-frame. Both grippers are open and empty. The shiny red stapler lies beneath the right gripper in front of the light wood cabinet, with its silver drawer handle above it. The stapler fills the edge of the right wrist view, while the left wrist faces the bottles across the table. The left arm stays idle as the right gripper lowers toward the stapler for the grasp.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": -0.1,
+          "z": -1.8,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 222,
+      "success": false
+    },
+    {
+      "turn": 7,
+      "frame_start": 152,
+      "frame_end": 157,
+      "plan": "Head view: stapler at (290, 207), right TCP at (298, 198), left TCP off-frame. Both grippers are open and empty. The shiny red stapler lies beneath the right gripper near the lower right of the head view, with the closed light wood drawer and its silver handle above it. The stapler fills the edge of the right wrist view, while the left wrist faces the bottles and orange tray. The left arm stays idle as the right gripper closes around the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 224,
+      "success": false
+    },
+    {
+      "turn": 8,
+      "frame_start": 157,
+      "frame_end": 187,
+      "plan": "Head view: stapler at (292, 207), right TCP at (299, 198), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the shiny red plastic stapler. The light wood cabinet stands beyond the stapler, with a pale handle across the drawer front; the stapler fills much of the right wrist view, while the left wrist faces the bottles and orange tray. The left arm lifts and turns its wrist to align with the drawer handle as the right arm steadily aligns the stapler with the drawer opening.",
+      "action": {
+        "left_arm": {
+          "x": 1.7,
+          "y": 2.8,
+          "z": 5.4,
+          "roll": 0.27,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": -0.2,
+          "z": -0.2,
+          "roll": -0.18,
+          "pitch": 0.0,
+          "yaw": -0.17
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 242,
+      "success": false
+    },
+    {
+      "turn": 9,
+      "frame_start": 187,
+      "frame_end": 215,
+      "plan": "Head view: stapler at (295, 207), right TCP at (301, 199), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the shiny red plastic stapler, which fills much of the right wrist view. The light wood cabinet stands between the arms, with a pale handle across the drawer front and the stapler near the lower right edge of the head view. The left arm lifts and turns its wrist to align the open jaws with the drawer handle while the right arm holds the stapler steady.",
+      "action": {
+        "left_arm": {
+          "x": 3.1,
+          "y": 4.2,
+          "z": 3.6,
+          "roll": 0.24,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -0.1,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 237,
+      "success": false
+    },
+    {
+      "turn": 10,
+      "frame_start": 215,
+      "frame_end": 247,
+      "plan": "Head view: stapler at (293, 207), right TCP at (299, 199), left TCP off-frame. The left gripper is open and empty, while the right gripper is closed around the shiny red plastic stapler, which fills the edge of the right wrist view. The light wood cabinet stands between the bottles in the left wrist view and the stapler in the right wrist view, with a pale handle across its lower drawer front. The left arm approaches the drawer handle and turns its wrist to align the open jaws with it while the right arm holds the stapler steady.",
+      "action": {
+        "left_arm": {
+          "x": 5.7,
+          "y": 5.5,
+          "z": 0.9,
+          "roll": 0.27,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 241,
+      "success": false
+    },
+    {
+      "turn": 11,
+      "frame_start": 247,
+      "frame_end": 273,
+      "plan": "Head view: stapler at (295, 207), left TCP at (32, 34), right TCP at (301, 198). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right of the scene and the tan cabinet with its drawer is centered; the left wrist view shows nearby bottles, while the right wrist view is close to the stapler. The left arm moves toward the cabinet drawer and reorients its wrist, as the right arm remains idle.",
+      "action": {
+        "left_arm": {
+          "x": 5.5,
+          "y": 3.6,
+          "z": -0.9,
+          "roll": 0.2,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 244,
+      "success": false
+    },
+    {
+      "turn": 12,
+      "frame_start": 273,
+      "frame_end": 302,
+      "plan": "Head view: stapler at (295, 210), left TCP at (83, 22), right TCP at (301, 199). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right and the tan cabinet drawer is ahead; the left wrist view shows the cabinet edge, while the right wrist view is close to the red stapler. The left arm lowers toward the drawer, aligning and reorienting its wrist, as the right arm stays idle.",
+      "action": {
+        "left_arm": {
+          "x": 7.7,
+          "y": 2.4,
+          "z": -4.2,
+          "roll": 0.24,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 244,
+      "success": false
+    },
+    {
+      "turn": 13,
+      "frame_start": 302,
+      "frame_end": 328,
+      "plan": "Head view: stapler at (295, 209), left TCP at (134, 36), right TCP at (301, 199). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right and the wooden cabinet drawer is ahead; the left wrist view shows the drawer’s pale handle, while the right wrist view is close to the red stapler. The left arm lowers toward the drawer handle, aligning and reorienting its wrist, as the right arm stays idle.",
+      "action": {
+        "left_arm": {
+          "x": 7.1,
+          "y": 0.3,
+          "z": -5.7,
+          "roll": 0.22,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 248,
+      "success": false
+    },
+    {
+      "turn": 14,
+      "frame_start": 328,
+      "frame_end": 351,
+      "plan": "Head view: stapler at (295, 209), left TCP at (177, 63), right TCP at (301, 199). The left gripper is open and empty in front of the smooth wooden cabinet, with the silver drawer handle just below its fingertips. The right gripper is closed around the shiny red plastic stapler near the lower right edge of the scene, and the stapler fills much of the right wrist view. The left arm lowers to align its fingers with the handle while the right arm holds the stapler steady.",
+      "action": {
+        "left_arm": {
+          "x": 4.0,
+          "y": -1.4,
+          "z": -6.2,
+          "roll": 0.19,
+          "pitch": -0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 234,
+      "success": false
+    },
+    {
+      "turn": 15,
+      "frame_start": 351,
+      "frame_end": 363,
+      "plan": "Head view: stapler at (295, 210), left TCP at (197, 90), right TCP at (301, 199). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right, the wooden cabinet and its drawer are ahead, and the left gripper is approaching from the lower left; the wrist views show the cabinet surface and the red stapler close to the right gripper. The left arm moves toward the drawer as the right arm steadily aligns the stapler with the cabinet opening.",
+      "action": {
+        "left_arm": {
+          "x": 0.3,
+          "y": 1.6,
+          "z": -0.4,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": -0.02
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": -0.12,
+          "pitch": 0.0,
+          "yaw": -0.11
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 257,
+      "success": false
+    },
+    {
+      "turn": 16,
+      "frame_start": 363,
+      "frame_end": 378,
+      "plan": "Head view: stapler at (293, 209), left TCP at (199, 87), right TCP at (299, 199). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right, the cabinet’s smooth wooden drawer is ahead, and the left gripper is approaching from the lower left; the wrist views show the cabinet surface and the red stapler close to the right gripper. The left arm moves toward the drawer to open it, while the right arm stays idle with the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": 2.2,
+          "z": -0.5,
+          "roll": 0.03,
+          "pitch": 0.01,
+          "yaw": -0.02
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 255,
+      "success": false
+    },
+    {
+      "turn": 17,
+      "frame_start": 378,
+      "frame_end": 386,
+      "plan": "Head view: stapler at (295, 210), left TCP at (200, 84), right TCP at (300, 200). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right, the cabinet drawer is ahead, and the left gripper approaches from the lower left; the wrist views show the cabinet surface and the red stapler close to the right gripper. The left arm moves toward the drawer to open it, while the right arm remains idle with the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": 0.3,
+          "z": -0.2,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 18,
+      "frame_start": 386,
+      "frame_end": 391,
+      "plan": "Head view: stapler at (292, 209), left TCP at (205, 84), right TCP at (298, 199). The left gripper is open and empty, while the right gripper is closed and holding the shiny red plastic stapler. In the head view, the stapler is near the lower right, the cabinet drawer is ahead, and the left gripper approaches from the lower left; the wrist views show the cabinet surface and stapler close-up. The left gripper is about to close around the drawer handle, while the right arm stays idle with the stapler.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": -8.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 244,
+      "success": false
+    },
+    {
+      "turn": 19,
+      "frame_start": 391,
+      "frame_end": 401,
+      "plan": "Head view: stapler at (293, 209), left TCP at (205, 82), right TCP at (299, 199). The left gripper is closed around the pale drawer handle, and the right gripper is closed around the shiny red stapler below and beside the light brown cabinet. The handle runs along the edge of the left wrist view, while the stapler fills much of the right wrist view. The left arm draws the drawer toward the stapler as the right arm holds it steady.",
+      "action": {
+        "left_arm": {
+          "x": 0.5,
+          "y": -1.6,
+          "z": -0.4,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 228,
+      "success": false
+    },
+    {
+      "turn": 20,
+      "frame_start": 401,
+      "frame_end": 421,
+      "plan": "Head view: stapler at (295, 209), left TCP at (208, 88), right TCP at (301, 199). The left gripper is closed around the pale drawer handle, and the right gripper is closed around the shiny red stapler below and beside the light wood cabinet. The handle is visible against the drawer face in the left wrist view, while the stapler fills much of the right wrist view. The left arm moves toward the stapler as the right arm holds it steady.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": -6.0,
+          "z": -0.1,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 226,
+      "success": false
+    },
+    {
+      "turn": 21,
+      "frame_start": 421,
+      "frame_end": 445,
+      "plan": "Head view: stapler at (293, 209), left TCP at (208, 112), right TCP at (299, 199). The left gripper is closed around the pale drawer handle, and the right gripper is closed around the shiny red stapler below and beside the open drawer. The wooden drawer front fills the left wrist view, while the stapler’s red casing is visible beside the dark gripper in the right wrist view. The left arm moves toward the stapler as the right arm holds it steady.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": -7.9,
+          "z": -0.1,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 230,
+      "success": false
+    },
+    {
+      "turn": 22,
+      "frame_start": 445,
+      "frame_end": 459,
+      "plan": "Head view: stapler at (293, 214), left TCP at (206, 148), right TCP at (299, 204). The left gripper is closed around the pale drawer handle, and the right gripper is closed around the shiny red stapler below and beside the open drawer. The wooden drawer front fills the left wrist view, while the stapler’s red casing is visible beside the dark gripper in the right wrist view. The left arm moves toward the stapler as the right arm lifts it into alignment with the drawer opening.",
+      "action": {
+        "left_arm": {
+          "x": 0.3,
+          "y": -0.3,
+          "z": 0.1,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 0.7,
+          "z": 1.5,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 237,
+      "success": false
+    },
+    {
+      "turn": 23,
+      "frame_start": 459,
+      "frame_end": 484,
+      "plan": "Head view: stapler at (297, 209), left TCP at (207, 147), right TCP at (303, 199). The left gripper is closed around the pale drawer handle, and the right gripper is closed around the shiny red stapler below and beside the open drawer. The wooden drawer front fills the left wrist view, while the stapler’s red casing is visible along the edge of the right wrist view. The left arm stays still as the right arm lifts the stapler toward the height of the drawer rim.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.2,
+          "z": 0.1,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": -0.3,
+          "y": 0.7,
+          "z": 3.5,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 236,
+      "success": false
+    },
+    {
+      "turn": 24,
+      "frame_start": 484,
+      "frame_end": 512,
+      "plan": "Head view: stapler at (300, 200), left TCP at (205, 149), right TCP at (307, 189). The left gripper is closed around the pale drawer handle, and the right gripper is closed around the shiny red stapler below and beside the open drawer. The wooden drawer front fills the left wrist view, while the stapler’s red casing is visible close to the right wrist camera. The left arm stays still as the right arm lifts the stapler toward the height of the drawer rim.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.2,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 0.2,
+          "y": -0.7,
+          "z": 9.2,
+          "roll": 0.0,
+          "pitch": 0.02,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 234,
+      "success": false
+    },
+    {
+      "turn": 25,
+      "frame_start": 512,
+      "frame_end": 544,
+      "plan": "Head view: left TCP at (205, 148), right TCP off-frame. stapler outside head frame, check wrist view. The left gripper is closed around the drawer handle, and the right gripper is closed around the shiny red stapler. The open wooden drawer extends from the cabinet, with its pale interior visible above the left gripper. The drawer front fills the left wrist view, while the stapler appears along the edge of the right wrist view. The left arm stays still as the right arm lifts the stapler into alignment with the drawer opening.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -5.0,
+          "y": 6.8,
+          "z": 2.4,
+          "roll": 0.08,
+          "pitch": -0.01,
+          "yaw": 0.11
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 232,
+      "success": false
+    },
+    {
+      "turn": 26,
+      "frame_start": 544,
+      "frame_end": 575,
+      "plan": "Head view: stapler at (285, 135), left TCP at (204, 151), right TCP at (292, 121). The left gripper is closed around the drawer handle, and the right gripper is closed around the shiny red stapler beside the open drawer. The left wrist view shows the wood grain and silver handle up close, while the right wrist view shows the stapler beside the pale drawer interior. The left arm stays still as the right arm carries the stapler toward the opening and turns its wrist to align the stapler for placement.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": 0.1,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -6.0,
+          "y": 5.7,
+          "z": 1.1,
+          "roll": 0.26,
+          "pitch": 0.01,
+          "yaw": 0.27
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 241,
+      "success": false
+    },
+    {
+      "turn": 27,
+      "frame_start": 575,
+      "frame_end": 600,
+      "plan": "Head view: stapler at (246, 104), left TCP at (204, 149), right TCP at (251, 89). Both grippers are closed and holding the object. The shiny red plastic stapler is beside the open drawer in the head view, with the wooden cabinet and its pale interior behind it; the wrist views show the stapler close to the drawer opening. The left arm stays idle while the right arm moves the stapler toward the drawer and reorients its wrist for placement.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": 0.1,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -5.0,
+          "y": 1.6,
+          "z": -0.2,
+          "roll": 0.21,
+          "pitch": 0.03,
+          "yaw": 0.27
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 229,
+      "success": false
+    },
+    {
+      "turn": 28,
+      "frame_start": 600,
+      "frame_end": 616,
+      "plan": "Head view: stapler at (215, 92), left TCP at (204, 154), right TCP at (219, 80). Both grippers are closed and holding the shiny red plastic stapler. In the head view, the stapler is positioned over the open drawer of the smooth wooden cabinet; the left wrist view shows it beside the cabinet’s wooden front, while the right wrist view shows it against the pale drawer interior. The left arm stays idle as the right arm lowers slightly toward the drawer, carrying the stapler toward its placement area.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": 0.2,
+          "roll": -0.01,
+          "pitch": -0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -2.0,
+          "y": 0.4,
+          "z": -0.4,
+          "roll": -0.09,
+          "pitch": -0.02,
+          "yaw": -0.14
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 239,
+      "success": false
+    },
+    {
+      "turn": 29,
+      "frame_start": 616,
+      "frame_end": 633,
+      "plan": "Head view: stapler at (203, 92), left TCP at (205, 154), right TCP at (206, 79). Both grippers are closed and holding the shiny red plastic stapler. In the head view, the stapler is positioned over the open drawer of the smooth wooden cabinet; the left wrist view shows it close to the cabinet interior, while the right wrist view shows it beside the pale drawer surface. The left arm stays idle as the right arm lowers the stapler toward the drawer.",
+      "action": {
+        "left_arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": 0.1,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.7,
+          "y": 0.1,
+          "z": -2.2,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 229,
+      "success": false
+    },
+    {
+      "turn": 30,
+      "frame_start": 633,
+      "frame_end": 636,
+      "plan": "Head view: stapler at (199, 101), left TCP at (203, 155), right TCP at (201, 88). Both grippers are closed and holding the shiny red plastic stapler. In the head view, the stapler is positioned over the open drawer of the smooth wooden cabinet; the left wrist view shows it close to the drawer interior, while the right wrist view shows its red body beside the pale cabinet surface. The left arm stays idle as the right gripper opens to release the stapler into the drawer.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 232,
+      "success": true
+    }
+  ]
+}

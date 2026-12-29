@@ -1,0 +1,630 @@
+{
+  "id": "rt_rand_scan_object",
+  "domain": "robotwin",
+  "variant": "randomized",
+  "task": "scan_object",
+  "instruction": "Raise the light beige cube and the compact black barcode scanner in parallel and scan the light beige cube with the compact black barcode scanner.",
+  "subtasks": null,
+  "subtask_instructions": null,
+  "video": "assets/videos/rt_rand_scan_object.mp4",
+  "poster": "assets/videos/rt_rand_scan_object_poster.png",
+  "resolution": [
+    1276,
+    316
+  ],
+  "fps": 20.0,
+  "duration_sec": 25.8,
+  "total_turns": 19,
+  "avg_output_tokens": 246.9,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 29,
+      "plan": "Head view: tea box at (263, 163), scanner at (88, 154), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The light beige cube sits on the right side of the dark tabletop, diagonally across from the compact black barcode scanner on the left. The left wrist camera faces a white tissue box and a wooden block, while the right wrist camera faces a yellow bottle and a silver fan. Both arms lift as the left wrist turns to align its jaws with the cube and the right wrist turns to align its jaws with the scanner handle.",
+      "action": {
+        "left_arm": {
+          "x": 0.7,
+          "y": 1.6,
+          "z": 5.6,
+          "roll": 0.15,
+          "pitch": 0.28,
+          "yaw": -0.06
+        },
+        "right_arm": {
+          "x": -1.0,
+          "y": 1.5,
+          "z": 5.5,
+          "roll": -0.07,
+          "pitch": 0.29,
+          "yaw": 0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 2,
+      "frame_start": 29,
+      "frame_end": 58,
+      "plan": "Head view: tea box at (262, 164), scanner at (88, 155), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The light beige cube sits on the right side of the dark tabletop, diagonally across from the compact black barcode scanner on the left. The cube appears at the lower right of the right wrist view, while the left wrist faces a white tissue box beside a wooden speaker. Both arms lift as the wrists turn to align the left gripper with the cube and the right gripper with the scanner handle.",
+      "action": {
+        "left_arm": {
+          "x": 1.1,
+          "y": 4.3,
+          "z": 2.9,
+          "roll": 0.14,
+          "pitch": 0.34,
+          "yaw": -0.05
+        },
+        "right_arm": {
+          "x": -1.6,
+          "y": 4.0,
+          "z": 3.0,
+          "roll": -0.07,
+          "pitch": 0.34,
+          "yaw": 0.06
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 241,
+      "success": false
+    },
+    {
+      "turn": 3,
+      "frame_start": 58,
+      "frame_end": 92,
+      "plan": "Head view: tea box at (262, 164), scanner at (87, 154), left TCP off-frame, right TCP off-frame. Both grippers are open and empty. The compact black scanner lies near the left edge of the tabletop, across from the light beige cube with a yellow emblem. The cube appears beside a fingertip in the right wrist view, while the left wrist view shows mostly the dark tabletop. The left arm approaches the scanner and turns its wrist to align the jaws with the handle, while the right arm approaches the cube and turns its wrist to align the jaws with opposite faces.",
+      "action": {
+        "left_arm": {
+          "x": 2.2,
+          "y": 6.9,
+          "z": 0.1,
+          "roll": 0.17,
+          "pitch": 0.42,
+          "yaw": -0.06
+        },
+        "right_arm": {
+          "x": -3.1,
+          "y": 6.4,
+          "z": 0.3,
+          "roll": -0.08,
+          "pitch": 0.41,
+          "yaw": 0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 246,
+      "success": false
+    },
+    {
+      "turn": 4,
+      "frame_start": 92,
+      "frame_end": 123,
+      "plan": "Head view: tea box at (261, 164), scanner at (80, 154), left TCP at (14, 116), right TCP off-frame. Both grippers are open and empty. The compact black scanner lies beside the left gripper, across the dark patterned tabletop from the light beige cube near the lower right edge of the head view. The cube’s yellow marking is visible above a fingertip in the right wrist view, while the left wrist view shows mostly tabletop. Both arms lower as their wrists turn to align the left gripper with the scanner handle and the right gripper with the cube.",
+      "action": {
+        "left_arm": {
+          "x": 3.7,
+          "y": 7.6,
+          "z": -2.5,
+          "roll": 0.16,
+          "pitch": 0.39,
+          "yaw": -0.09
+        },
+        "right_arm": {
+          "x": -5.0,
+          "y": 7.0,
+          "z": -2.4,
+          "roll": -0.11,
+          "pitch": 0.39,
+          "yaw": 0.08
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 252,
+      "success": false
+    },
+    {
+      "turn": 5,
+      "frame_start": 123,
+      "frame_end": 144,
+      "plan": "Head view: target 1 at (263, 164), target 2 at (85, 148), left TCP at (46, 116), right TCP at (301, 121). Both grippers are open and empty. The light beige cube sits beneath the right gripper, with its marked face filling much of the right wrist view, while the compact black barcode scanner lies beneath the left gripper and appears along the edge of its wrist view. The left arm lowers toward the scanner as the right arm lowers toward the cube and turns its wrist to align the jaws with the cube’s sides.",
+      "action": {
+        "left_arm": {
+          "x": 2.0,
+          "y": 3.2,
+          "z": -1.8,
+          "roll": 0.05,
+          "pitch": 0.14,
+          "yaw": -0.05
+        },
+        "right_arm": {
+          "x": -2.7,
+          "y": 2.7,
+          "z": -1.9,
+          "roll": -0.25,
+          "pitch": 0.14,
+          "yaw": -0.17
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 253,
+      "success": false
+    },
+    {
+      "turn": 6,
+      "frame_start": 144,
+      "frame_end": 167,
+      "plan": "Head view: tea box at (263, 164), scanner at (83, 154), left TCP at (58, 116), right TCP at (283, 124). Both grippers are open and empty. The compact black barcode scanner lies beneath the left gripper, across the dark patterned tabletop from the light beige cube beneath the right gripper. The scanner handle appears along the edge of the left wrist view, while the cube’s gold emblem fills much of the right wrist view. Both arms lower, aligning the left jaws around the scanner handle and the right jaws with opposite sides of the cube.",
+      "action": {
+        "left_arm": {
+          "x": 0.5,
+          "y": 0.4,
+          "z": -6.1,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": -0.5,
+          "y": 0.4,
+          "z": -6.2,
+          "roll": 0.11,
+          "pitch": 0.0,
+          "yaw": 0.12
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 254,
+      "success": false
+    },
+    {
+      "turn": 7,
+      "frame_start": 167,
+      "frame_end": 181,
+      "plan": "Head view: tea box at (265, 161), scanner at (85, 151), left TCP at (66, 133), right TCP at (273, 141). Both grippers are open and empty. The left gripper hovers above the compact black barcode scanner, while the right gripper is poised over the light beige cube on the opposite side of the tabletop. The cube fills much of the right wrist view, while the left wrist view shows mostly the patterned tabletop. Both arms lower, bringing the left gripper toward the scanner handle and the right gripper toward the cube.",
+      "action": {
+        "left_arm": {
+          "x": 0.2,
+          "y": -0.1,
+          "z": -2.2,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": -0.1,
+          "z": -2.2,
+          "roll": 0.0,
+          "pitch": 0.02,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 8,
+      "frame_start": 181,
+      "frame_end": 186,
+      "plan": "Head view: tea box at (261, 165), scanner at (85, 151), left TCP at (69, 140), right TCP at (269, 148). Both grippers are open and empty. The left jaws straddle the compact black barcode scanner, while the right jaws flank the light beige cube across the patterned tabletop. The cube’s pale face and yellow marking fill much of the right wrist view, while the left wrist view is mostly obscured. The left gripper closes around the scanner handle as the right gripper closes around the cube.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": -8.0
+        },
+        "right_gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 240,
+      "success": false
+    },
+    {
+      "turn": 9,
+      "frame_start": 186,
+      "frame_end": 200,
+      "plan": "Head view: tea box at (259, 163), scanner at (84, 148), left TCP at (69, 140), right TCP at (267, 148). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube across the tabletop. The cube fills much of the right wrist view, while the left wrist view shows mostly the dark gripper and the patterned tabletop. Both arms lift together, raising the scanner and cube in parallel for the scan.",
+      "action": {
+        "left_arm": {
+          "x": -0.4,
+          "y": 0.6,
+          "z": 1.5,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": -0.01
+        },
+        "right_arm": {
+          "x": 0.3,
+          "y": 0.5,
+          "z": 1.6,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 239,
+      "success": false
+    },
+    {
+      "turn": 10,
+      "frame_start": 200,
+      "frame_end": 217,
+      "plan": "Head view: tea box at (264, 159), scanner at (82, 143), left TCP at (67, 134), right TCP at (273, 143). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube across the tabletop. The scanner is partly obscured in the left wrist view, while the cube’s pale face and yellow marking fill much of the right wrist view. Both arms lift together, raising the scanner and cube in parallel for the scan.",
+      "action": {
+        "left_arm": {
+          "x": -1.0,
+          "y": 0.4,
+          "z": 2.5,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 1.0,
+          "y": 0.4,
+          "z": 2.5,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 238,
+      "success": false
+    },
+    {
+      "turn": 11,
+      "frame_start": 217,
+      "frame_end": 243,
+      "plan": "Head view: tea box at (270, 153), scanner at (74, 135), left TCP at (59, 126), right TCP at (280, 135). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube across the tabletop. The cube fills much of the right wrist view, while the left wrist view shows mostly the dark gripper and the patterned tabletop. Both arms lift together, raising the scanner and cube in parallel for the scan.",
+      "action": {
+        "left_arm": {
+          "x": -3.6,
+          "y": -0.8,
+          "z": 8.9,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 3.6,
+          "y": -0.6,
+          "z": 8.8,
+          "roll": 0.01,
+          "pitch": 0.02,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 239,
+      "success": false
+    },
+    {
+      "turn": 12,
+      "frame_start": 243,
+      "frame_end": 278,
+      "plan": "Head view: scanner at (42, 113), left TCP at (26, 102), right TCP off-frame. target outside head frame, check wrist view. The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube. The scanner is partly visible at the edge of the head view, while the cube fills much of the right wrist view; the left wrist view is largely obscured. The left arm steadily aims the scanner at the cube as the right arm lowers the cube and turns its wrist to present the cube’s face to the scanner.",
+      "action": {
+        "left_arm": {
+          "x": -0.2,
+          "y": 0.3,
+          "z": 0.3,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 1.5,
+          "y": 5.6,
+          "z": -2.6,
+          "roll": 1.01,
+          "pitch": 0.43,
+          "yaw": 0.67
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 245,
+      "success": false
+    },
+    {
+      "turn": 13,
+      "frame_start": 278,
+      "frame_end": 316,
+      "plan": "Head view: tea box at (277, 83), scanner at (44, 106), left TCP at (24, 97), right TCP at (294, 68). The left gripper is closed around the compact black barcode scanner at the left edge of the head view, and the right gripper is closed around the light beige cube at the opposite edge. The cube fills much of the right wrist view, while the left wrist view shows mostly the dark tabletop. The left arm holds the scanner steady as the right arm lowers the cube and turns its wrist to align the cube’s face with the scanner.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -1.7,
+          "y": 4.3,
+          "z": -2.6,
+          "roll": 0.32,
+          "pitch": -0.53,
+          "yaw": 0.13
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 249,
+      "success": false
+    },
+    {
+      "turn": 14,
+      "frame_start": 316,
+      "frame_end": 349,
+      "plan": "Head view: tea box at (165, 54), scanner at (48, 105), left TCP at (25, 97), right TCP at (255, 41). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube. The scanner appears below and left of the cube in the head view, with its dark housing along the edge of the left wrist view. The cube fills much of the right wrist view, with the scanner visible beyond its edge. The left arm holds the scanner steady as the right arm lowers the cube and turns its wrist to align the cube’s face with the scanner.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": 1.0,
+          "y": 1.7,
+          "z": -2.0,
+          "roll": 0.18,
+          "pitch": -0.34,
+          "yaw": 0.14
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 261,
+      "success": false
+    },
+    {
+      "turn": 15,
+      "frame_start": 349,
+      "frame_end": 379,
+      "plan": "Head view: tea box at (220, 22), scanner at (46, 109), left TCP at (23, 97), right TCP at (248, 25). The left gripper is closed around the compact black barcode scanner at the lower left of the head view, and the right gripper is closed around the light beige cube at the upper right. The cube fills much of the right wrist view, while the left wrist view shows mostly the patterned tabletop. The left arm holds the scanner steady as the right arm lowers the cube and turns its wrist to align the cube’s face with the scanner.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -1.9,
+          "y": -1.6,
+          "z": -1.5,
+          "roll": 0.13,
+          "pitch": -0.22,
+          "yaw": 0.25
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 250,
+      "success": false
+    },
+    {
+      "turn": 16,
+      "frame_start": 379,
+      "frame_end": 406,
+      "plan": "Head view: tea box at (203, 28), scanner at (46, 104), left TCP at (24, 97), right TCP at (234, 32). The left gripper is closed around the compact black barcode scanner at the lower left of the head view, and the right gripper is closed around the light beige cube at the upper right. The cube fills much of the right wrist view, while the left wrist view shows mostly the patterned tabletop. The left arm holds the scanner steady as the right arm brings the cube toward it and turns the wrist to present the cube’s face for scanning.",
+      "action": {
+        "left_arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "right_arm": {
+          "x": -0.8,
+          "y": -1.7,
+          "z": 0.9,
+          "roll": -0.03,
+          "pitch": -0.06,
+          "yaw": 0.34
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 251,
+      "success": false
+    },
+    {
+      "turn": 17,
+      "frame_start": 406,
+      "frame_end": 444,
+      "plan": "Head view: tea box at (196, 44), scanner at (48, 106), left TCP at (24, 97), right TCP at (234, 44). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube across the tabletop. The cube fills much of the right wrist view, with the scanner visible beside its upper edge; the left wrist view shows mostly the patterned tabletop. The left arm lowers the scanner and turns its wrist to aim it at the cube while the right arm holds the cube steady.",
+      "action": {
+        "left_arm": {
+          "x": 2.6,
+          "y": 2.3,
+          "z": -4.2,
+          "roll": 1.28,
+          "pitch": 0.56,
+          "yaw": 1.16
+        },
+        "right_arm": {
+          "x": -0.2,
+          "y": -0.1,
+          "z": -0.1,
+          "roll": 0.0,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 248,
+      "success": false
+    },
+    {
+      "turn": 18,
+      "frame_start": 444,
+      "frame_end": 475,
+      "plan": "Head view: tea box at (199, 46), scanner at (117, 106), left TCP at (84, 98), right TCP at (233, 45). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube. The scanner appears below and left of the cube in the head view, while the cube fills much of the right wrist view with the scanner visible beside it. The left arm lowers the scanner and turns its wrist to aim at the cube as the right arm steadily aligns the cube with the scanner.",
+      "action": {
+        "left_arm": {
+          "x": 2.1,
+          "y": 2.0,
+          "z": -3.0,
+          "roll": 0.09,
+          "pitch": -0.45,
+          "yaw": 0.01
+        },
+        "right_arm": {
+          "x": 0.1,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 248,
+      "success": false
+    },
+    {
+      "turn": 19,
+      "frame_start": 475,
+      "frame_end": 485,
+      "plan": "Head view: tea box at (196, 45), scanner at (150, 72), left TCP at (126, 73), right TCP at (229, 45). The left gripper is closed around the compact black barcode scanner, and the right gripper is closed around the light beige cube. The scanner sits below and left of the cube in the head view, with its dark housing visible beside the cube in the right wrist view. The left arm lowers the scanner and turns its wrist to aim it at the cube while the right arm holds the cube steady.",
+      "action": {
+        "left_arm": {
+          "x": 2.0,
+          "y": 0.6,
+          "z": -2.0,
+          "roll": 0.07,
+          "pitch": -0.41,
+          "yaw": -0.06
+        },
+        "right_arm": {
+          "x": -0.1,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "left_gripper": {
+          "width": 0.0
+        },
+        "right_gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 242,
+      "success": true
+    }
+  ]
+}

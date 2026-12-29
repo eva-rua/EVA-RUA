@@ -1,0 +1,631 @@
+{
+  "id": "libero10_t02_stove_moka_pot",
+  "domain": "libero",
+  "variant": "long",
+  "task": "libero_10/task_2/trial_10",
+  "instruction": "turn on the stove and put the moka pot on it",
+  "subtasks": null,
+  "subtask_instructions": null,
+  "video": "assets/videos/libero10_t02_stove_moka_pot.mp4",
+  "poster": "assets/videos/libero10_t02_stove_moka_pot_poster.png",
+  "resolution": [
+    1032,
+    512
+  ],
+  "fps": 20.0,
+  "duration_sec": 13.2,
+  "total_turns": 29,
+  "avg_output_tokens": 177.8,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 10,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 65), TCP at (63, 31). The gripper is open and empty. In the agent view, the moka pot sits below and slightly to the right of the gripper, with the stove control farther right. In the wrist view, the pot is near the top center, the stove is on the left, and the control is just below it. The gripper should move horizontally toward the control to line up for contact.",
+      "action": {
+        "arm": {
+          "x": 1.3,
+          "y": 9.1,
+          "z": -0.3,
+          "roll": 0.01,
+          "pitch": -0.04,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 176,
+      "success": false
+    },
+    {
+      "turn": 2,
+      "frame_start": 10,
+      "frame_end": 17,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (78, 33). The gripper is open and empty. In the agent view, the moka pot sits below and slightly left of the gripper, with the stove control behind the pot and to its right. In the wrist view, the control appears just below the burner and left of the gap between the fingertips. The gripper should move horizontally toward the control to line up its fingertips.",
+      "action": {
+        "arm": {
+          "x": 1.1,
+          "y": 5.9,
+          "z": -3.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 170,
+      "success": false
+    },
+    {
+      "turn": 3,
+      "frame_start": 17,
+      "frame_end": 26,
+      "plan": "Agent view: moka pot at (66, 85), flat stove at (93, 66), TCP at (87, 38). The gripper is open and empty. In the agent view, the moka pot sits to the left of the stove and closer to the front of the table, while the gripper is above and slightly left of the control. In the wrist view, the control is just ahead of the gap between the fingertips, with the burner behind it. Lower the gripper while shifting slightly right to line up the fingers with the control.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": 3.0,
+          "z": -8.6,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 183,
+      "success": false
+    },
+    {
+      "turn": 4,
+      "frame_start": 26,
+      "frame_end": 35,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (91, 50). The gripper is open and empty. In the agent view, it hovers above the stove control, with the moka pot to the left and slightly forward of the burner. In the wrist view, the control sits between the fingertips, directly below the burner in the image. The gripper should lower toward the control while keeping its fingers open and aligned with it.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 2.1,
+          "z": -8.8,
+          "roll": 0.03,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 171,
+      "success": false
+    },
+    {
+      "turn": 5,
+      "frame_start": 35,
+      "frame_end": 46,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (93, 60). The gripper is open and empty, with its fingertips poised around the stove control rather than holding the moka pot. In the agent view, the pot sits to the left and slightly forward of the stove, while the gripper is aligned over the control; in the wrist view, the burner fills the upper part of the frame and the control is centered between the fingertips. The immediate intent is to close the gripper around the control in preparation for turning it.",
+      "action": {
+        "arm": {
+          "x": -0.2,
+          "y": 0.1,
+          "z": -0.4,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 188,
+      "success": false
+    },
+    {
+      "turn": 6,
+      "frame_start": 46,
+      "frame_end": 49,
+      "plan": "Agent view: moka pot at (66, 85), flat stove at (93, 65), TCP at (93, 60). The gripper is partially closed and empty. In the agent view, it hovers over the stove control, with the moka pot upright on the tabletop to the left and slightly forward of the burner. In the wrist view, the burner fills the upper part of the frame and the control sits near the lower center. Make a small alignment adjustment to center the fingertips on the control.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 0.5,
+          "z": -0.2,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 174,
+      "success": false
+    },
+    {
+      "turn": 7,
+      "frame_start": 49,
+      "frame_end": 53,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 65), TCP at (94, 60). The gripper is partially closed and empty. In the agent view, the moka pot sits to the left and slightly forward of the stove, while the gripper hovers over the stove control. In the wrist view, the burner is ahead of the gripper and the control is near the lower center. Make a small alignment adjustment to center the gripper on the control before engaging it.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 0.5,
+          "z": -0.1,
+          "roll": 0.01,
+          "pitch": 0.04,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 177,
+      "success": false
+    },
+    {
+      "turn": 8,
+      "frame_start": 53,
+      "frame_end": 56,
+      "plan": "Agent view: moka pot at (66, 84), flat stove at (93, 65), TCP at (94, 60). The gripper is partially closed and empty. In the agent view, it hovers over the stove control, with the moka pot upright on the tabletop to the left of the burner. In the wrist view, the control is near the center below the burner, and the gripper fingers frame the lower edge. Make a small alignment adjustment to center the gripper on the control before engaging it.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 0.5,
+          "z": -0.1,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 178,
+      "success": false
+    },
+    {
+      "turn": 9,
+      "frame_start": 56,
+      "frame_end": 65,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 65), TCP at (95, 60). The gripper is partially closed and empty. In the agent view, the moka pot sits to the left and slightly forward of the stove, while the gripper hovers over the stove control. In the wrist view, the burner fills the upper part of the frame and the control is centered just beyond the gripper. The next motion is a small adjustment to line the gripper up with the control.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 0.0,
+          "z": -0.1,
+          "roll": 0.05,
+          "pitch": 0.08,
+          "yaw": 0.21
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 180,
+      "success": false
+    },
+    {
+      "turn": 10,
+      "frame_start": 65,
+      "frame_end": 79,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (94, 61). The gripper is partially closed and empty. In the agent view, it hovers over the stove control, with the moka pot upright on the tabletop to the left and slightly forward of the burner. In the wrist view, the control is near the center below the burner rings. Make a fine alignment adjustment at the control before reaching for the pot.",
+      "action": {
+        "arm": {
+          "x": 0.0,
+          "y": -0.2,
+          "z": -0.1,
+          "roll": -0.01,
+          "pitch": -0.01,
+          "yaw": 0.62
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 169,
+      "success": false
+    },
+    {
+      "turn": 11,
+      "frame_start": 79,
+      "frame_end": 91,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 65), TCP at (93, 61). The gripper is partially closed and empty, with its fingertips just above the stove control rather than holding the moka pot. In the agent view, the pot sits to the left and slightly forward of the stove, while the gripper is aligned over the control; in the wrist view, the control is centered between the fingertips and the glowing burner is at the upper right. The immediate intent is to open the gripper and clear the control.",
+      "action": {
+        "arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.02
+        },
+        "gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 185,
+      "success": false
+    },
+    {
+      "turn": 12,
+      "frame_start": 91,
+      "frame_end": 99,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 65), TCP at (94, 61). The gripper is open and empty above the stove. In the agent view, the moka pot stands to the left of the burner and closer to the front of the table. In the wrist view, the stove edge appears on the right and the pot is outside the frame. The gripper should move horizontally away from the burner to align its open fingers over the pot.",
+      "action": {
+        "arm": {
+          "x": 3.8,
+          "y": -0.7,
+          "z": 7.3,
+          "roll": 0.06,
+          "pitch": 0.01,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 173,
+      "success": false
+    },
+    {
+      "turn": 13,
+      "frame_start": 99,
+      "frame_end": 108,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (95, 55). The gripper is open and empty above the stove. In the agent view, the moka pot stands to the left of the glowing burner and slightly closer to the front of the table. The wrist view shows the burner at the upper right and the pot near the lower center, just ahead of the gripper. Move horizontally away from the stove to align the open fingers over the pot.",
+      "action": {
+        "arm": {
+          "x": 4.9,
+          "y": -2.6,
+          "z": 6.0,
+          "roll": 0.05,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 176,
+      "success": false
+    },
+    {
+      "turn": 14,
+      "frame_start": 108,
+      "frame_end": 117,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (92, 53). The gripper is open and empty. In the agent view, the moka pot sits to the left of the glowing burner and below and left of the gripper. The wrist view shows the burner ahead and to the right of the open fingers, with the pot outside the frame. Move the gripper horizontally away from the burner to line up the fingers with the pot.",
+      "action": {
+        "arm": {
+          "x": 5.9,
+          "y": -5.8,
+          "z": 4.3,
+          "roll": -0.01,
+          "pitch": -0.03,
+          "yaw": 0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 173,
+      "success": false
+    },
+    {
+      "turn": 15,
+      "frame_start": 117,
+      "frame_end": 126,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 66), TCP at (85, 51). The gripper is open and empty. In the agent view, the moka pot sits below and to the left of the gripper, with the glowing burner behind the pot to its right. The wrist view shows the burner near the center, ahead of the open fingers. The gripper should move horizontally toward the pot to align the fingers for a grasp.",
+      "action": {
+        "arm": {
+          "x": 4.2,
+          "y": -6.5,
+          "z": 2.3,
+          "roll": 0.03,
+          "pitch": -0.11,
+          "yaw": 0.08
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 170,
+      "success": false
+    },
+    {
+      "turn": 16,
+      "frame_start": 126,
+      "frame_end": 135,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 66), TCP at (74, 55). The gripper is open and empty. In the agent view, the moka pot sits below and slightly left of the gripper, with the glowing burner behind the pot to its right. In the wrist view, the pot appears near the lower right and the burner is toward the upper left. Move the gripper horizontally toward the pot to align the open fingers for a grasp.",
+      "action": {
+        "arm": {
+          "x": 3.7,
+          "y": -6.5,
+          "z": 0.3,
+          "roll": -0.01,
+          "pitch": -0.15,
+          "yaw": 0.09
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 174,
+      "success": false
+    },
+    {
+      "turn": 17,
+      "frame_start": 135,
+      "frame_end": 145,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (62, 57). The gripper is open and empty. In the agent view, the moka pot sits below and slightly to the right of the gripper, with the glowing burner farther right and behind the pot. In the wrist view, the pot appears just ahead of the fingertips and slightly right of center, with the burner to its upper left. Lower the gripper while shifting it sideways to align the open fingers with the pot for a grasp.",
+      "action": {
+        "arm": {
+          "x": 2.5,
+          "y": -4.9,
+          "z": -1.6,
+          "roll": -0.03,
+          "pitch": -0.12,
+          "yaw": 0.11
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 185,
+      "success": false
+    },
+    {
+      "turn": 18,
+      "frame_start": 145,
+      "frame_end": 153,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (51, 61). The gripper is open and empty. In the agent view, the moka pot sits below and to the right of the gripper, with the glowing burner behind the pot and to its right. In the wrist view, the pot is just ahead of the fingertips and slightly right of center, with the burner farther up and left. Lower the gripper while shifting it sideways to align the open fingers with the pot for a grasp.",
+      "action": {
+        "arm": {
+          "x": 1.2,
+          "y": -0.3,
+          "z": -3.5,
+          "roll": -0.06,
+          "pitch": -0.07,
+          "yaw": 0.13
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 185,
+      "success": false
+    },
+    {
+      "turn": 19,
+      "frame_start": 153,
+      "frame_end": 164,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (51, 71). The gripper is open and empty. In the agent view, the moka pot sits below and to the right of the gripper, with the glowing burner behind the pot and farther right. In the wrist view, the pot is just ahead of the fingertips and slightly left of center, with the burner beyond it to the left. Lower the gripper while shifting it sideways to align the open fingers with the pot for a grasp.",
+      "action": {
+        "arm": {
+          "x": -1.2,
+          "y": 0.8,
+          "z": -3.9,
+          "roll": -0.09,
+          "pitch": -0.03,
+          "yaw": 0.11
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 185,
+      "success": false
+    },
+    {
+      "turn": 20,
+      "frame_start": 164,
+      "frame_end": 177,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 65), TCP at (53, 72). The gripper is open and empty. In the agent view, the moka pot sits below and to the right of the gripper, with the glowing burner farther right and behind the pot. In the wrist view, the pot is just ahead of the fingertips and the burner is beyond it toward the upper left. Lower the gripper while shifting sideways to align the open fingers with the pot handle.",
+      "action": {
+        "arm": {
+          "x": -1.8,
+          "y": 1.3,
+          "z": -3.9,
+          "roll": -0.09,
+          "pitch": 0.01,
+          "yaw": 0.08
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 178,
+      "success": false
+    },
+    {
+      "turn": 21,
+      "frame_start": 177,
+      "frame_end": 183,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (57, 75). The gripper is open and empty. In the agent view, the moka pot sits just below and to the right of the gripper, with the glowing burner farther right and behind it. In the wrist view, the pot lid is centered between the open fingers and the burner is at the upper left. The next motion is a small adjustment to center the fingers on the lid for a grasp.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": -0.1,
+          "z": -0.2,
+          "roll": -0.09,
+          "pitch": 0.01,
+          "yaw": 0.06
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 178,
+      "success": false
+    },
+    {
+      "turn": 22,
+      "frame_start": 183,
+      "frame_end": 188,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (56, 75). The gripper is open and empty. In the agent view, the moka pot sits just below and to the right of the gripper, with the glowing burner farther right and behind it. In the wrist view, the pot fills the center, its handle points toward the gap between the fingers, and the burner appears at the upper left. Make a small adjustment to center the fingers on the handle for a grasp.",
+      "action": {
+        "arm": {
+          "x": 1.4,
+          "y": -0.1,
+          "z": -0.2,
+          "roll": -0.03,
+          "pitch": 0.01,
+          "yaw": 0.09
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 182,
+      "success": false
+    },
+    {
+      "turn": 23,
+      "frame_start": 188,
+      "frame_end": 199,
+      "plan": "Agent view: moka pot at (67, 85), flat stove at (93, 66), TCP at (56, 77). The gripper is open and empty, with its fingers beside the moka pot’s handle. In the agent view, the pot sits just below and to the right of the gripper, with the glowing burner farther right and slightly behind it. In the wrist view, the pot is centered between the fingertips and the burner is visible at the upper left. Close the fingers around the handle to secure the pot before lifting it toward the burner.",
+      "action": {
+        "arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 184,
+      "success": false
+    },
+    {
+      "turn": 24,
+      "frame_start": 199,
+      "frame_end": 202,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 66), TCP at (57, 77). The gripper is closed around the moka pot’s handle, holding the pot upright. In the agent view, the pot sits just to the right of the gripper, with the glowing burner farther right and slightly behind it. In the wrist view, the lid is centered above the fingers and the burner is at the upper left. Carry the pot horizontally toward the burner to align its base over the glowing ring.",
+      "action": {
+        "arm": {
+          "x": 0.3,
+          "y": 0.0,
+          "z": 0.3,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 180,
+      "success": false
+    },
+    {
+      "turn": 25,
+      "frame_start": 202,
+      "frame_end": 210,
+      "plan": "Agent view: moka pot at (67, 84), flat stove at (93, 66), TCP at (56, 77). The gripper is closed around the moka pot’s handle, holding the pot upright. In the agent view, the pot sits just to the right of the gripper, with the glowing burner farther right and slightly behind it. In the wrist view, the lid is centered above the fingers and the burner is at the upper left. Carry the pot horizontally toward the burner to align its base over the glowing ring.",
+      "action": {
+        "arm": {
+          "x": -0.3,
+          "y": 2.1,
+          "z": 6.1,
+          "roll": 0.08,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 181,
+      "success": false
+    },
+    {
+      "turn": 26,
+      "frame_start": 210,
+      "frame_end": 216,
+      "plan": "Agent view: moka pot at (70, 76), flat stove at (93, 66), TCP at (60, 70). The gripper is closed around the moka pot’s handle, holding the pot upright. In the agent view, the pot sits just to the right of the gripper, with the glowing burner farther right; in the wrist view, the pot fills the center and the burner is visible beyond its upper left edge. Carry the pot horizontally toward the burner, keeping it upright until its base is centered over the heating ring.",
+      "action": {
+        "arm": {
+          "x": -0.7,
+          "y": 4.6,
+          "z": 4.0,
+          "roll": 0.06,
+          "pitch": -0.01,
+          "yaw": 0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 182,
+      "success": false
+    },
+    {
+      "turn": 27,
+      "frame_start": 216,
+      "frame_end": 222,
+      "plan": "Agent view: moka pot at (79, 69), flat stove at (92, 66), TCP at (69, 62). The gripper is closed around the moka pot’s handle, holding the pot upright. In the agent view, the pot sits just to the right of the gripper, with the glowing burner farther right; in the wrist view, the pot fills the center and partly obscures the burner behind it. Make a small lateral adjustment while keeping the pot upright to center its base over the burner.",
+      "action": {
+        "arm": {
+          "x": -0.8,
+          "y": 4.7,
+          "z": 0.0,
+          "roll": 0.02,
+          "pitch": -0.01,
+          "yaw": 0.03
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 177,
+      "success": false
+    },
+    {
+      "turn": 28,
+      "frame_start": 222,
+      "frame_end": 229,
+      "plan": "Agent view: moka pot at (88, 67), flat stove unconfirmed, TCP at (77, 62). The gripper is closed and holding the moka pot. In the agent view, the pot sits just to the right of the gripper, with the glowing burner farther right and slightly lower in the image. The wrist view shows the pot directly ahead of the fingers, but the burner is out of sight. Carry the pot horizontally toward the burner to align its base over the glowing ring.",
+      "action": {
+        "arm": {
+          "x": -2.8,
+          "y": 5.9,
+          "z": -1.8,
+          "roll": 0.01,
+          "pitch": 0.01,
+          "yaw": 0.05
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 170,
+      "success": false
+    },
+    {
+      "turn": 29,
+      "frame_start": 229,
+      "frame_end": 235,
+      "plan": "Agent view: moka pot unconfirmed, flat stove unconfirmed, TCP at (88, 61). The gripper is closed and appears to be holding the moka pot. In the agent view, the gripper is over the glowing burner, though the pot is hard to distinguish; in the wrist view, the pot’s pale body and dark lid fill the center, with the stove edge visible below. Lower the pot while shifting it sideways to center its base on the burner, keeping the grasp closed until the pot is supported.",
+      "action": {
+        "arm": {
+          "x": -2.8,
+          "y": 1.3,
+          "z": -6.3,
+          "roll": 0.01,
+          "pitch": -0.01,
+          "yaw": 0.05
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 172,
+      "success": true
+    }
+  ]
+}

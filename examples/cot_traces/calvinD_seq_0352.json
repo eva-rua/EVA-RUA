@@ -1,0 +1,1042 @@
+{
+  "id": "calvinD_seq_0352",
+  "domain": "calvin",
+  "variant": "zeroshot",
+  "task": "calvinD_seq_0352",
+  "instruction": "move_slider_left -> turn_on_led -> push_red_block_left -> lift_red_block_table -> place_in_drawer",
+  "subtasks": [
+    "move_slider_left",
+    "turn_on_led",
+    "push_red_block_left",
+    "lift_red_block_table",
+    "place_in_drawer"
+  ],
+  "subtask_instructions": [
+    "push the sliding door to the left side",
+    "press the button to turn on the led light",
+    "go push the red block left",
+    "grasp and lift the red block",
+    "store the grasped block in the drawer"
+  ],
+  "video": "assets/videos/calvinD_seq_0352.mp4",
+  "poster": "assets/videos/calvinD_seq_0352_poster.png",
+  "resolution": [
+    808,
+    400
+  ],
+  "fps": 20.0,
+  "duration_sec": 12.0,
+  "total_turns": 42,
+  "avg_output_tokens": 162.4,
+  "verified_success": true,
+  "turns": [
+    {
+      "turn": 1,
+      "frame_start": 1,
+      "frame_end": 7,
+      "plan": "Static view: sliding door handle at (153, 67), TCP at (110, 125). The gripper is open and empty, positioned below and apart from the dark handle on the wooden sliding door. The door sits within the tabletop structure, with a purple piece nearby and a red piece on the surface below; the gripper view shows the same open tool approaching the door. It begins lifting smoothly while aligning toward the handle to prepare for pushing the door.",
+      "action": {
+        "arm": {
+          "x": 1.0,
+          "y": 7.6,
+          "z": 3.1,
+          "roll": -0.01,
+          "pitch": -0.04,
+          "yaw": 0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 164,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 2,
+      "frame_start": 7,
+      "frame_end": 14,
+      "plan": "Static view: sliding door handle at (153, 67), TCP at (121, 99). The white gripper is open and empty above the wooden tabletop, with the dark vertical handle higher and to its right on the sliding door. In the wrist view, the red block sits below the fingertips near the center, with the black circular object beside it. The gripper moves toward the lower part of the door handle to line up for the push.",
+      "action": {
+        "arm": {
+          "x": 1.1,
+          "y": 7.4,
+          "z": 0.6,
+          "roll": -0.01,
+          "pitch": -0.01,
+          "yaw": 0.05
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 160,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 3,
+      "frame_start": 14,
+      "frame_end": 22,
+      "plan": "Static view: sliding door handle at (155, 67), TCP at (132, 80). The gripper is open and empty, with its fingertips just below and to the left of the dark handle on the wooden sliding door. In the gripper view, the handle appears between the separated fingertips, with the red block below it on the tabletop. The gripper lowers as it aligns its fingertips with the handle.",
+      "action": {
+        "arm": {
+          "x": 1.0,
+          "y": 3.8,
+          "z": -3.7,
+          "roll": 0.01,
+          "pitch": 0.05,
+          "yaw": 0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 154,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 4,
+      "frame_start": 22,
+      "frame_end": 31,
+      "plan": "Static view: sliding door handle at (153, 67), TCP at (146, 81). The gripper is open and empty, with its fingertips just below and slightly left of the dark handle on the wooden sliding door. In the gripper view, the handle appears between the separated fingertips, with the red block visible below on the tabletop. The gripper lowers toward the handle, aligning its fingertips for the push along the track.",
+      "action": {
+        "arm": {
+          "x": -0.6,
+          "y": 4.5,
+          "z": -3.5,
+          "roll": -0.02,
+          "pitch": 0.04,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 158,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 5,
+      "frame_start": 31,
+      "frame_end": 37,
+      "plan": "Static view: sliding door handle at (153, 67), TCP at (158, 80). The gripper is open and empty, with its fingertips just below the dark handle on the wooden sliding door. In the gripper view, the handle appears between the separated fingertips, while the red block sits below it on the tabletop. The fingers close around the handle to grasp it for the push along the track.",
+      "action": {
+        "arm": {
+          "x": -0.1,
+          "y": 0.3,
+          "z": -0.2,
+          "roll": -0.01,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 151,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 6,
+      "frame_start": 37,
+      "frame_end": 39,
+      "plan": "Static view: sliding door handle at (153, 67), TCP at (158, 80). The gray gripper is partially closed around the dark handle on the wooden sliding door. In the tabletop view, the fingertips sit just below the handle, while the gripper view shows the handle between them and the red block below. The gripper moves toward the handle to press against it and slide the panel along its track toward the cabinet’s left side.",
+      "action": {
+        "arm": {
+          "x": -0.4,
+          "y": 0.3,
+          "z": -0.1,
+          "roll": -0.01,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 160,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 7,
+      "frame_start": 39,
+      "frame_end": 43,
+      "plan": "Static view: sliding door handle unconfirmed, TCP at (159, 80). The gray gripper is partially closed around the target at the front of the wooden sliding door, with the red block visible below it in the gripper view. The door’s dark handle is visible on the far side of the static view, while the near side sits beside the gripper. The gripper moves toward the door to push it along its track toward the left side.",
+      "action": {
+        "arm": {
+          "x": -6.0,
+          "y": 0.1,
+          "z": 0.0,
+          "roll": 0.04,
+          "pitch": 0.01,
+          "yaw": 0.07
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 158,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 8,
+      "frame_start": 43,
+      "frame_end": 48,
+      "plan": "Static view: sliding door handle at (141, 67), TCP at (145, 80). The gray gripper is partially closed around the dark handle on the wooden sliding door. In the tabletop view, the fingertips sit just below the handle, with the open compartment on the door’s right; in the close view, the handle is near the upper center and the red block rests on the wood below. The gripper moves toward the handle to push the door along its track toward the compartment’s left wall.",
+      "action": {
+        "arm": {
+          "x": -8.9,
+          "y": 0.1,
+          "z": 0.9,
+          "roll": 0.05,
+          "pitch": -0.02,
+          "yaw": 0.13
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 172,
+      "success": false,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 9,
+      "frame_start": 48,
+      "frame_end": 49,
+      "plan": "Static view: sliding door handle at (119, 67), TCP at (123, 78). The gray gripper is partially closed around the dark handle on the wooden sliding door. In the tabletop view, the fingertips sit just below the handle, with the open compartment beside the door and the black and red blocks on the shelf below. The close view shows the handle between the fingertips as the gripper moves toward it to engage the door for the push.",
+      "action": {
+        "arm": {
+          "x": -9.7,
+          "y": -0.2,
+          "z": 0.5,
+          "roll": 0.03,
+          "pitch": -0.02,
+          "yaw": 0.16
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 161,
+      "success": true,
+      "subtask_index": 0,
+      "subtask_name": "move_slider_left",
+      "subtask_instruction": "push the sliding door to the left side"
+    },
+    {
+      "turn": 10,
+      "frame_start": 49,
+      "frame_end": 58,
+      "plan": "Static view: LED button at (108, 117), TCP at (113, 77). The gray gripper is partially closed around the target. In the static view, the round black LED button sits on the wooden surface below the gripper, beside the red block. In the gripper view, the button appears just below the fingertips near the center. The gripper moves toward the button to line up for the press.",
+      "action": {
+        "arm": {
+          "x": -1.2,
+          "y": -1.0,
+          "z": 0.3,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 155,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 11,
+      "frame_start": 58,
+      "frame_end": 66,
+      "plan": "Static view: LED button at (108, 117), TCP at (111, 79). The gray gripper is partially closed around the target. In the static view, the round black LED button sits on the wooden surface below the gripper, with the red block beside it; in the gripper view, the button appears just below the fingertips. The gripper moves toward the button to line up for the press.",
+      "action": {
+        "arm": {
+          "x": -0.4,
+          "y": -1.1,
+          "z": 0.5,
+          "roll": 0.01,
+          "pitch": -0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 155,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 12,
+      "frame_start": 66,
+      "frame_end": 70,
+      "plan": "Static view: LED button at (108, 117), TCP at (104, 80). The gray gripper is in a closed-fist posture above the wooden tabletop. The round black LED button sits below the gripper and beside the red block, with the blue block farther back. In the gripper view, the button appears below and slightly off center from the fingertips. The gripper descends while aligning its fingertips over the button for the press.",
+      "action": {
+        "arm": {
+          "x": 1.0,
+          "y": -3.2,
+          "z": -5.5,
+          "roll": -0.02,
+          "pitch": 0.11,
+          "yaw": 0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 163,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 13,
+      "frame_start": 70,
+      "frame_end": 74,
+      "plan": "Static view: LED button at (108, 117), TCP at (109, 100). The gray gripper is in a closed-fist posture above the round black LED button on the wooden tabletop. The red block sits beside the button, and the wrist camera shows the button just below the fingertips, slightly off center. The gripper descends toward the button while aligning its fingertips over the center for the press.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": -2.8,
+          "z": -2.3,
+          "roll": -0.02,
+          "pitch": 0.04,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 156,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 14,
+      "frame_start": 74,
+      "frame_end": 86,
+      "plan": "Static view: LED button at (109, 119), TCP at (109, 110). The gray gripper is in a closed-fist posture just above the round black LED button on the wooden tabletop. The red block sits beside the button, and the wrist camera shows the button directly beneath the fingertips. The gripper lowers toward the button, aligning its fingertips over the center for the press.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": -0.6,
+          "z": -1.8,
+          "roll": -0.03,
+          "pitch": 0.03,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 152,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 15,
+      "frame_start": 86,
+      "frame_end": 94,
+      "plan": "Static view: LED button at (109, 118), TCP at (108, 111). The gray gripper is in a closed-fist posture just above the round black LED button on the wooden tabletop. The red block sits beside the button, and the gripper camera shows the button directly beneath the fingertips. The gripper lifts smoothly away from the button after the press.",
+      "action": {
+        "arm": {
+          "x": 0.9,
+          "y": 0.2,
+          "z": 1.9,
+          "roll": 0.01,
+          "pitch": -0.06,
+          "yaw": -0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 147,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 16,
+      "frame_start": 94,
+      "frame_end": 104,
+      "plan": "Static view: LED button at (108, 117), TCP at (109, 107). The gray gripper is closed and holding the round black LED button near the front edge of the wooden tabletop, with the red block beside it. In the gripper view, the button sits directly beneath the fingertips. The gripper opens to release the button.",
+      "action": {
+        "arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": 0.8,
+          "roll": 0.01,
+          "pitch": -0.02,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 142,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 17,
+      "frame_start": 104,
+      "frame_end": 106,
+      "plan": "Static view: LED button at (108, 117), TCP at (108, 105). The gray gripper is open above the round black LED button on the wooden tabletop, with the red block beside the button and the blue block farther back. In the gripper camera, the button appears just below the gap between the fingertips. The arm settles smoothly above the button after release, leaving it unpressed.",
+      "action": {
+        "arm": {
+          "x": 0.8,
+          "y": 0.1,
+          "z": 1.2,
+          "roll": 0.01,
+          "pitch": -0.02,
+          "yaw": -0.03
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 153,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 18,
+      "frame_start": 106,
+      "frame_end": 108,
+      "plan": "Static view: LED button at (108, 117), TCP at (107, 103). The gray gripper is open above the round black LED button on the wooden tabletop, with the red block beside the button and the blue block farther back. In the gripper camera, the button appears just below the gap between the fingertips. The gripper moves toward the button to line up for the press.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": -0.3,
+          "z": 0.3,
+          "roll": 0.01,
+          "pitch": -0.01,
+          "yaw": -0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 152,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 19,
+      "frame_start": 108,
+      "frame_end": 117,
+      "plan": "Static view: LED button at (108, 117), TCP at (107, 102). The gray gripper is open and empty above the round black LED button on the wooden tabletop. The red block sits beside the button, and the wrist camera shows the button just below the gap between the fingertips. The gripper approaches the button and begins closing its fingers to grasp it.",
+      "action": {
+        "arm": {
+          "x": 0.1,
+          "y": -0.2,
+          "z": -0.2,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 144,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 20,
+      "frame_start": 117,
+      "frame_end": 120,
+      "plan": "Static view: LED button at (108, 117), TCP at (107, 104). The gray gripper is in a closed-fist posture above the round black LED button on the wooden tabletop. The red block sits beside the button, and the wrist camera shows the button just below the fingertips, nearly centered in the frame. The gripper descends toward the button, aligning its fingertips over the center for the press.",
+      "action": {
+        "arm": {
+          "x": 0.1,
+          "y": -1.3,
+          "z": -1.8,
+          "roll": -0.02,
+          "pitch": 0.03,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 158,
+      "success": false,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 21,
+      "frame_start": 120,
+      "frame_end": 121,
+      "plan": "Static view: LED button at (110, 120), TCP at (109, 110). The gray gripper is in a closed-fist posture just above the round black LED button on the wooden tabletop. The red block sits beside the button, and the wrist camera shows the button directly beneath the fingertips. The gripper descends to press the button and turn on the LED.",
+      "action": {
+        "arm": {
+          "x": 0.1,
+          "y": -0.1,
+          "z": -1.8,
+          "roll": -0.02,
+          "pitch": 0.03,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 148,
+      "success": true,
+      "subtask_index": 1,
+      "subtask_name": "turn_on_led",
+      "subtask_instruction": "press the button to turn on the led light"
+    },
+    {
+      "turn": 22,
+      "frame_start": 121,
+      "frame_end": 125,
+      "plan": "Static view: red block at (153, 124), TCP at (109, 113). The gripper is in a closed-fist posture, with its dark tip above and to the left of the red block on the wooden tabletop. The blue block sits farther back, while the green and yellow blocks are on the raised surface behind it. In the gripper view, the red block is partly visible at the right edge. The gripper rises while lining up with the red block’s near face for the push.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": 0.1,
+          "z": 3.6,
+          "roll": 0.05,
+          "pitch": -0.07,
+          "yaw": -0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 175,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 23,
+      "frame_start": 125,
+      "frame_end": 135,
+      "plan": "Static view: red block at (152, 124), TCP at (107, 104). The gripper is closed and empty, with its fingertips above the black block on the wooden tabletop. The red block sits to the right of the black block, with open tabletop on its left. In the gripper view, the black block is centered beneath the fingertips and the red block is partly visible at the edge. The fingers open for clearance as the gripper approaches the red block’s left face.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": 0.0,
+          "z": 0.8,
+          "roll": 0.0,
+          "pitch": -0.01,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 170,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 24,
+      "frame_start": 135,
+      "frame_end": 138,
+      "plan": "Static view: red block at (152, 124), TCP at (104, 102). The gripper is open and empty, with its fingers spread around the approach area. The red block sits on the wooden tabletop near the front edge, below and to the right of the gripper in the static view; the blue block is farther back, while green and yellow objects are near the rear edge. The gripper view shows the red block partly at the edge of the scene. The arm begins lifting smoothly while aligning toward the red block in preparation to push it.",
+      "action": {
+        "arm": {
+          "x": 2.0,
+          "y": 0.2,
+          "z": 2.1,
+          "roll": 0.01,
+          "pitch": -0.04,
+          "yaw": -0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 186,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 25,
+      "frame_start": 138,
+      "frame_end": 143,
+      "plan": "Static view: red block at (153, 124), TCP at (105, 98). The gripper is open and empty, poised above the tabletop. The red block sits near the middle of the wooden surface, with the gripper approaching from nearby; the other colored blocks remain scattered across the table. The gripper lowers toward the red block while aligning to make contact for the requested push.",
+      "action": {
+        "arm": {
+          "x": 8.8,
+          "y": -2.7,
+          "z": -1.4,
+          "roll": -0.05,
+          "pitch": 0.04,
+          "yaw": -0.15
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 151,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 26,
+      "frame_start": 143,
+      "frame_end": 148,
+      "plan": "Static view: red block at (153, 124), TCP at (123, 108). The gripper is open and empty, poised above the tabletop. The red block sits near the front of the wooden surface, with the blue block farther back and the green and yellow blocks near the rear; the gripper approaches from above and beside the red block in both views. It lowers while aligning toward the red block, preparing to make contact and push it toward the left side of the table.",
+      "action": {
+        "arm": {
+          "x": 7.0,
+          "y": -0.5,
+          "z": -1.8,
+          "roll": -0.04,
+          "pitch": 0.02,
+          "yaw": -0.08
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 171,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 27,
+      "frame_start": 148,
+      "frame_end": 153,
+      "plan": "Static view: red block at (153, 124), TCP at (141, 114). The gripper is open and empty, poised above the red block. The red block sits on the wooden tabletop near the manipulator, with a blue block and other colored objects farther across the surface; the gripper view also shows the red block beneath the open fingers. The arm lowers toward the red block while aligning to make contact before pushing it.",
+      "action": {
+        "arm": {
+          "x": 0.4,
+          "y": 0.8,
+          "z": -3.9,
+          "roll": 0.01,
+          "pitch": 0.06,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 161,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 28,
+      "frame_start": 153,
+      "frame_end": 159,
+      "plan": "Static view: red block at (152, 125), TCP at (150, 122). The gripper is open and empty, with its fingertips poised around the red block on the wooden tabletop. The blue block sits farther back, while the black object is nearer the front edge; the gripper view shows the red block centered between the fingertips. The fingers close around the red block to grasp it in preparation for the push.",
+      "action": {
+        "arm": {
+          "x": -0.2,
+          "y": 0.2,
+          "z": -0.3,
+          "roll": 0.0,
+          "pitch": 0.0,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": -8.0
+        }
+      },
+      "output_tokens": 155,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 29,
+      "frame_start": 159,
+      "frame_end": 161,
+      "plan": "Static view: red block unconfirmed, TCP at (151, 123). The gripper is partially closed around the red block, which is near the front edge of the wooden tabletop; the blue block and green object are farther back, with a dark object nearby. The gripper view also shows the red block at the grasp site. The arm is poised to translate toward the block and begin pushing it across the tabletop.",
+      "action": {
+        "arm": {
+          "x": -0.6,
+          "y": 0.3,
+          "z": -0.5,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 151,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 30,
+      "frame_start": 161,
+      "frame_end": 166,
+      "plan": "Static view: red block unconfirmed, TCP at (150, 123). The gripper is partially closed around the red block, which is near the front edge of the wooden tabletop; the blue block and other colored objects remain farther across the surface. In the gripper view, the red block is directly beneath the gripper, while the static view shows the intended push path toward the block’s left side. The gripper begins lifting upward while aligning with the red block.",
+      "action": {
+        "arm": {
+          "x": -7.3,
+          "y": 1.2,
+          "z": 3.6,
+          "roll": 0.08,
+          "pitch": -0.08,
+          "yaw": 0.05
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 163,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 31,
+      "frame_start": 166,
+      "frame_end": 170,
+      "plan": "Static view: red block unconfirmed, TCP at (128, 110). The gripper is partially closed around the red block, which is near the front of the wooden tabletop; the blue block sits farther back, with a green block and a yellow object along the rear edge. The gripper is poised over the red block and will translate toward it to begin the push.",
+      "action": {
+        "arm": {
+          "x": -4.2,
+          "y": 0.5,
+          "z": -0.1,
+          "roll": 0.01,
+          "pitch": 0.0,
+          "yaw": 0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 141,
+      "success": false,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 32,
+      "frame_start": 170,
+      "frame_end": 171,
+      "plan": "Static view: red block at (124, 110), TCP at (120, 109). The gray gripper is partially closed around the red block near the front edge of the wooden tabletop, with the blue block farther back. In the gripper view, the red block sits between the fingertips beside a black circular feature. The gripper lowers toward the tabletop while aligning its fingertips with the side of the red block for the push.",
+      "action": {
+        "arm": {
+          "x": -3.7,
+          "y": 1.3,
+          "z": -2.4,
+          "roll": -0.01,
+          "pitch": 0.02,
+          "yaw": 0.03
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 159,
+      "success": true,
+      "subtask_index": 2,
+      "subtask_name": "push_red_block_left",
+      "subtask_instruction": "go push the red block left"
+    },
+    {
+      "turn": 33,
+      "frame_start": 171,
+      "frame_end": 173,
+      "plan": "Static view: red block at (125, 111), TCP at (120, 110). The gripper is partially closed around the red block near the front edge of the wooden tabletop, with the blue block farther back. In the gripper view, the red block sits between the pale fingertips beside a black circular feature. The gripper rises slightly to begin lifting the red block from the tabletop.",
+      "action": {
+        "arm": {
+          "x": 0.5,
+          "y": 0.1,
+          "z": 0.5,
+          "roll": 0.01,
+          "pitch": -0.02,
+          "yaw": -0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 151,
+      "success": false,
+      "subtask_index": 3,
+      "subtask_name": "lift_red_block_table",
+      "subtask_instruction": "grasp and lift the red block"
+    },
+    {
+      "turn": 34,
+      "frame_start": 173,
+      "frame_end": 178,
+      "plan": "Static view: red block at (124, 111), TCP at (121, 110). The gray gripper is partially closed around the red block near the front edge of the wooden tabletop, with the blue block farther back. In the gripper camera, the red block sits between the fingertips beside a black circular feature. The gripper rises while centering its grasp on the red block to lift it clear of the tabletop.",
+      "action": {
+        "arm": {
+          "x": 5.5,
+          "y": 0.0,
+          "z": 3.2,
+          "roll": -0.01,
+          "pitch": -0.04,
+          "yaw": -0.07
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 157,
+      "success": false,
+      "subtask_index": 3,
+      "subtask_name": "lift_red_block_table",
+      "subtask_instruction": "grasp and lift the red block"
+    },
+    {
+      "turn": 35,
+      "frame_start": 178,
+      "frame_end": 180,
+      "plan": "Static view: red block at (131, 104), TCP at (128, 102). The gripper is partially closed around the red block, with its fingers engaged at the block. In the static view, the red block is beneath the gripper near the front of the wooden tabletop, while a blue block and a yellow object are farther across the surface; the gripper view shows the red block held at the fingertips. The arm begins lifting the red block upward while aligning its grasp around the target.",
+      "action": {
+        "arm": {
+          "x": -8.8,
+          "y": 1.2,
+          "z": 2.9,
+          "roll": 0.05,
+          "pitch": -0.05,
+          "yaw": 0.08
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 174,
+      "success": true,
+      "subtask_index": 3,
+      "subtask_name": "lift_red_block_table",
+      "subtask_instruction": "grasp and lift the red block"
+    },
+    {
+      "turn": 36,
+      "frame_start": 180,
+      "frame_end": 185,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 75), red block at (114, 97), drawer handle at (136, 239), TCP at (110, 95). The gripper is partially closed around the red block, which appears between the fingertips in the gripper view. The blue block sits farther back on the wooden surface, while the open drawer extends below the front edge of the table. The gripper lowers the red block while aligning it with the drawer opening.",
+      "action": {
+        "arm": {
+          "x": 7.1,
+          "y": -5.1,
+          "z": -1.2,
+          "roll": -0.03,
+          "pitch": 0.03,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 180,
+      "success": false,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    },
+    {
+      "turn": 37,
+      "frame_start": 185,
+      "frame_end": 190,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 75), red block at (122, 111), blue drawer handle off-frame, TCP at (119, 109). The gripper is partially closed around the red block near the front edge of the wooden tabletop. The blue block sits farther back, while the open drawer extends below the front edge with its dark handle visible in the gripper view. The gripper lowers the red block while aligning it with the drawer opening for placement.",
+      "action": {
+        "arm": {
+          "x": 6.2,
+          "y": -6.1,
+          "z": -1.3,
+          "roll": -0.02,
+          "pitch": 0.04,
+          "yaw": -0.04
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 177,
+      "success": false,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    },
+    {
+      "turn": 38,
+      "frame_start": 190,
+      "frame_end": 194,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 75), red block at (129, 128), drawer handle at (136, 239), TCP at (127, 127). The gripper is partially closed around the red block near the front edge of the wooden tabletop, above the open drawer. The blue block sits farther back, and the gripper camera shows the red block centered between the fingertips with the drawer opening below. The gripper moves closer to the red block in preparation for placing it in the drawer.",
+      "action": {
+        "arm": {
+          "x": 2.0,
+          "y": -2.6,
+          "z": -0.6,
+          "roll": -0.01,
+          "pitch": 0.01,
+          "yaw": -0.03
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 188,
+      "success": false,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    },
+    {
+      "turn": 39,
+      "frame_start": 194,
+      "frame_end": 199,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 76), red block at (129, 135), drawer handle at (136, 239), TCP at (126, 134). The gripper is partially closed around the red block near the front edge of the wooden tabletop, above the open drawer. The blue block sits farther back on the tabletop, while the gripper view shows the red block between the fingertips with the drawer rim below. The gripper lowers the red block while aligning it with the drawer opening for placement.",
+      "action": {
+        "arm": {
+          "x": 5.9,
+          "y": -4.3,
+          "z": -4.1,
+          "roll": -0.04,
+          "pitch": 0.07,
+          "yaw": -0.08
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 190,
+      "success": false,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    },
+    {
+      "turn": 40,
+      "frame_start": 199,
+      "frame_end": 204,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 75), red block at (143, 156), drawer handle at (136, 239), TCP at (139, 155). The gripper is partially closed around the red block above the open wooden drawer. The blue block sits on the shelf above and behind the target, while the gripper view shows the red block between the fingertips with the drawer floor beneath it. The gripper lowers the red block toward the drawer floor, aligning it for placement.",
+      "action": {
+        "arm": {
+          "x": 1.5,
+          "y": -1.9,
+          "z": -4.9,
+          "roll": -0.03,
+          "pitch": 0.04,
+          "yaw": -0.02
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 186,
+      "success": false,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    },
+    {
+      "turn": 41,
+      "frame_start": 204,
+      "frame_end": 209,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 75), red block at (151, 173), drawer handle at (116, 238), TCP at (147, 172). The gripper is partially closed around the red block above the open wooden drawer. The blue block sits on the shelf above and behind the gripper, while the gripper view shows the red block between the fingertips with the drawer floor beneath it. The gripper lowers the red block toward the drawer floor.",
+      "action": {
+        "arm": {
+          "x": 0.3,
+          "y": -0.6,
+          "z": -4.8,
+          "roll": -0.03,
+          "pitch": 0.04,
+          "yaw": 0.01
+        },
+        "gripper": {
+          "width": 0.0
+        }
+      },
+      "output_tokens": 181,
+      "success": false,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    },
+    {
+      "turn": 42,
+      "frame_start": 209,
+      "frame_end": 210,
+      "plan": "Static view: pink block unconfirmed, blue block at (194, 75), red block at (158, 186), drawer handle off-frame, TCP at (155, 184). The gripper is partially closed around the red block, which is positioned at the open drawer’s lower area; the blue block remains on the upper wooden surface, and the pink block is not clearly visible. The gripper view shows the red block beneath the fingers, while the static view places the drawer opening below the tabletop. The gripper is about to open and release the red block into the drawer.",
+      "action": {
+        "arm": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.1,
+          "roll": 0.0,
+          "pitch": 0.01,
+          "yaw": 0.0
+        },
+        "gripper": {
+          "width": 8.0
+        }
+      },
+      "output_tokens": 191,
+      "success": true,
+      "subtask_index": 4,
+      "subtask_name": "place_in_drawer",
+      "subtask_instruction": "store the grasped block in the drawer"
+    }
+  ]
+}
