@@ -4,12 +4,12 @@
 
 # EVA-RUA: Efficient, Versatile, and Aligned Robot-Use Agents
 
-**Brian Qiu**<sup>1,&dagger;</sup> &middot; **Zitai Sun**<sup>2,&dagger;</sup> &middot; **Yiqun Li**<sup>3</sup> &middot; **Xiangrui Zeng**<sup>3</sup> &middot; **Sen Cui**<sup>4</sup> &middot; **Cheng Yin**<sup>3,5,*</sup> &middot; **Mengwei Xu**<sup>2,*</sup>
+**Brian Qiu**<sup>1,&dagger;</sup> &middot; **Zitai Sun**<sup>2,&dagger;</sup> &middot; **Yiqun Li**<sup>3</sup> &middot; **Xiangrui Zeng**<sup>3</sup> &middot; **Sen Cui**<sup>4</sup> &middot; **Cheng Yin**<sup>3,5,&#42;</sup> &middot; **Mengwei Xu**<sup>2,&#42;</sup>
 
 <sup>1</sup>University of Chinese Academy of Sciences &nbsp;&middot;&nbsp; <sup>2</sup>Beijing University of Posts and Telecommunications<br />
 <sup>3</sup>Huazhong University of Science and Technology &nbsp;&middot;&nbsp; <sup>4</sup>Tsinghua University &nbsp;&middot;&nbsp; <sup>5</sup>Beijing Zhongguancun Academy
 
-<sub><sup>&dagger;</sup>Equal contribution &nbsp;&middot;&nbsp; <sup>*</sup>Corresponding authors</sub>
+<sub><sup>&dagger;</sup>Equal contribution &nbsp;&middot;&nbsp; <sup>&#42;</sup>Corresponding authors</sub>
 
 <br />
 
@@ -60,24 +60,22 @@ Watch frame-synced multi-view rollouts with live reasoning at **[eva-rua.github.
 <table>
   <thead>
     <tr>
-      <th width="33%">RoboTwin 2.0 · Randomized</th>
-      <th width="33%">RoboTwin 2.0 · Randomized</th>
-      <th width="33%">RoboTwin 2.0 · Randomized</th>
+      <th colspan="3">RoboTwin 2.0 &middot; Dual-Arm Rollouts (Randomized &amp; Clean)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center">
+      <td align="center" width="33%">
         <a href="assets/videos/rt_rand_place_burger_fries.mp4"><img src="assets/videos/rt_rand_place_burger_fries_poster.png" alt="place_burger_fries randomized" width="100%" /></a><br />
         <b><code>place_burger_fries</code> (Rand)</b><br />
         <a href="assets/videos/rt_rand_place_burger_fries.mp4">MP4</a> &middot; <a href="examples/cot_traces/rt_rand_place_burger_fries.json">CoT JSON</a>
       </td>
-      <td align="center">
+      <td align="center" width="33%">
         <a href="assets/videos/rt_rand_stack_blocks_three.mp4"><img src="assets/videos/rt_rand_stack_blocks_three_poster.png" alt="stack_blocks_three randomized" width="100%" /></a><br />
         <b><code>stack_blocks_three</code> (Rand)</b><br />
         <a href="assets/videos/rt_rand_stack_blocks_three.mp4">MP4</a> &middot; <a href="examples/cot_traces/rt_rand_stack_blocks_three.json">CoT JSON</a>
       </td>
-      <td align="center">
+      <td align="center" width="33%">
         <a href="assets/videos/rt_rand_blocks_ranking_rgb.mp4"><img src="assets/videos/rt_rand_blocks_ranking_rgb_poster.png" alt="blocks_ranking_rgb randomized" width="100%" /></a><br />
         <b><code>blocks_ranking_rgb</code> (Rand)</b><br />
         <a href="assets/videos/rt_rand_blocks_ranking_rgb.mp4">MP4</a> &middot; <a href="examples/cot_traces/rt_rand_blocks_ranking_rgb.json">CoT JSON</a>
